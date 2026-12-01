@@ -4,14 +4,14 @@ title: 可觀察性
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 2529742d787a4cf42c21f983ee4ca3926b7fe5cf
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '1159'
+source-wordcount: '1160'
 ht-degree: 0%
 ---
 # 可觀察性 {#observability}
 
-以簡單語言提出問題，以瞭解您Marketo例項中的活動，例如，誰變更了個人欄位、行銷活動為何有或未有動作、某人如何加入清單、是否有傳送電子郵件，或排程執行的專案。
+以簡單語言提出問題，以瞭解您Marketo Engage環境中的活動，例如，人員的欄位有何變更、促銷活動為何有動作、人員如何加入清單、是否有電子郵件傳送，或排程執行的專案。
 
 ## 關於可觀察性技能 {#about-the-observability-skill}
 

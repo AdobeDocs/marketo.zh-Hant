@@ -26,9 +26,9 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57f148c56e1d0690db8abdac5ba22dfeed20c35f
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '576'
+source-wordcount: '608'
 ht-degree: 10%
 ---
 # 發行說明： 2026年11月 {#release-notes-nov-26}
@@ -52,6 +52,16 @@ ht-degree: 10%
    <td><strong>個人層級的電子郵件追蹤</strong>：個人層級的電子郵件追蹤覆寫可讓您控制個人電子郵件的開啟和點選追蹤；支援同意和隱私權要求。</td>
    <td>已發行</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">個人層級的電子郵件追蹤</a></td>
+  </tr>
+  <tr>
+   <td> </td>
+   <td> </td>
+   <td> </td>
+  </tr>
+  <tr>
+   <td><strong>可觀察性技能</strong>：以淺顯的語言提出問題，以瞭解您的Marketo Engage環境中的活動（例如，是什麼改變了個人的欄位，為什麼行銷活動有或沒有採取行動，等等）。</td>
+   <td>已發行</td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">可觀察性</a></td>
   </tr>
   <tr>
    <td> </td>
