@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '287'
 ht-degree: 5%
@@ -47,15 +47,13 @@ ht-degree: 5%
 
 1. 在「我的Marketo」中，按一下「**[!UICONTROL Admin]**」。
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
-
 1. 選取「**[!UICONTROL LaunchPoint]**」。
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-1.png)
 
 1. 按一下「**[!UICONTROL New]**」下拉式選單，選取「**[!UICONTROL New Service]**」。
 
-   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-3.png)
+   ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-2.png)
 
 1. 輸入&#x200B;**[!UICONTROL Display Name]**&#x200B;並選取&#x200B;**[!UICONTROL Google AdWords]**。
 
@@ -69,7 +67,7 @@ ht-degree: 5%
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-5.png)
 
-1. 選取與&#x200B;**[!DNL Google AdWords]**&#x200B;關聯的帳戶。
+1. Select您的帳戶與&#x200B;**[!DNL Google AdWords]**&#x200B;相關聯。
 
    ![](assets/add-google-adwords-as-a-launchpoint-service-with-a-manager-6.png)
 
