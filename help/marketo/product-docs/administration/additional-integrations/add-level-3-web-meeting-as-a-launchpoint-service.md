@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 49dbcad17e968737f60a4599101171c67205c315
 workflow-type: tm+mt
 source-wordcount: '83'
 ht-degree: 4%
@@ -35,27 +35,23 @@ Marketo會管理您的[!DNL Level 3 Web Meeting]註冊和出席情況。
 
 1. 在「我的Marketo」中，按一下「**[!UICONTROL Admin]**」。
 
+1. 按一下「**[!UICONTROL LaunchPoint]**」。
+
    ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-1.png)
 
-1. 按一下「**[!UICONTROL LaunchPoint]**」。
+1. Select **[!UICONTROL New]**，然後&#x200B;**[!UICONTROL New Service]**。
 
    ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-2.png)
 
-1. 選取&#x200B;**[!UICONTROL New]**，然後選取&#x200B;**[!UICONTROL New Service]**。
+1. 輸入&#x200B;**[!UICONTROL Display Name]**。 在&#x200B;**[!UICONTROL Service]**&#x200B;下，選取&#x200B;**[!UICONTROL Level 3 Web Meeting]**。
 
    ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-3.png)
 
-1. 輸入&#x200B;**[!UICONTROL Display Name]**。 在&#x200B;**[!UICONTROL Service]**&#x200B;下，選取&#x200B;**[!UICONTROL Level 3 Web Meeting]**。
+1. 輸入您的&#x200B;**[!UICONTROL Access Number]**、**[!UICONTROL Access Code]**&#x200B;和&#x200B;**[!UICONTROL Passcode]**，然後按一下&#x200B;**[!UICONTROL Create]**。
 
    ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-4.png)
 
-1. 輸入您的&#x200B;**[!UICONTROL Access Number]**、**[!UICONTROL Access Code]**&#x200B;和&#x200B;**[!UICONTROL Passcode]**，然後按一下&#x200B;**[!UICONTROL Create]**。
-
-   ![](assets/add-level-three-web-meeting-as-a-launchpoint-service-5.png)
-
-您的[!DNL Level 3 Web Meeting]帳戶現已與Marketo同步！
-
-![](assets/add-level-three-web-meeting-as-a-launchpoint-service-6.png)
+您的[!DNL Level 3 Web Meeting]帳戶現在已與Marketo同步。
 
 >[!MORELIKETHIS]
 >
