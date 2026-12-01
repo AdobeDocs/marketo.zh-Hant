@@ -1,8 +1,8 @@
 ---
 solution: Marketo Engage
 product: marketo
-description: 瞭解電子郵件Designer及其拖放編輯器。 在Marketo Engage中建立和自訂電子郵件範本，以提升生產力。
-title: 概觀
+description: 瞭解電子郵件Designer的拖放介面、現成可用的範本、模組和品牌主題，以及如何存取並立即開始。
+title: 電子郵件設計工具概觀
 feature: Email Designer
 exl-id: d31ce148-1feb-411e-bd10-453a6c7878fb
 TQID: 'https://experienceleague.adobe.com/cw1syg5OvYwuB1v-MnQEmW7NB5-A5TnkBn-bnxEzFgw'
@@ -34,22 +34,20 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
 workflow-type: tm+mt
-source-wordcount: '672'
-ht-degree: 89%
+source-wordcount: '670'
+ht-degree: 34%
 ---
 # 電子郵件設計工具概觀 {#overview}
 
-歡迎使用新的 Adobe Marketo Engage 電子郵件設計工具。
-
-電子郵件設計工具是 Marketo Engage 的最新創新，旨在提供改版後的電子郵件和電子郵件範本建立體驗，透過提供視覺化拖放編輯器和標準現成可用的範本來提高生產力和效率。 輕鬆地建立自訂的電子郵件範本，無需花錢請廠商協助。
+電子郵件Designer提供舊版電子郵件編輯器的現代化替代方案，具備視覺化的拖放介面和標準立即可用的範本，可改善生產力和效率。 它可讓您在內部建立及自訂電子郵件範本，而不需要向外部廠商付費。
 
 ## 如何存取 {#how-to-access}
 
 +++了解如何存取電子郵件設計工具
 
-為了存取新的電子郵件設計工具，您的 Marketo Engage 訂閱必須遷移至 [Adobe Identity Management 系統 (IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 [Marketo 支援](https://nation.marketo.com/t5/support/ct-p/Support)聯絡。
+若要存取Email Designer，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您的尚未移轉，請連絡Adobe客戶團隊（您的客戶經理）或[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support)。
 
 ### 新增使用者 {#add-users}
 
@@ -71,43 +69,45 @@ ht-degree: 89%
 
 ### 快速入門 {#getting-started}
 
-* [電子郵件編寫](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}：了解如何在新的編輯器中建立、設計和參照電子郵件。
+[電子郵件編寫](/help/marketo/product-docs/email-marketing/email-designer/email-authoring.md){target="_blank"}文章包含您開始使用所需的一切。 瞭解如何在電子郵件Designer中建立、設計和參考電子郵件。
 
-* [電子郵件範本編寫](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}：了解如何在新的編輯器中建立、設計和存取電子郵件範本。
+**其他實用的入門文章**
+
+* [電子郵件範本編寫](/help/marketo/product-docs/email-marketing/email-designer/email-template-authoring.md){target="_blank"}：瞭解如何在電子郵件Designer中建立、設計和存取電子郵件範本。
 
 * [片段](/help/marketo/product-docs/email-marketing/email-designer/fragments.md){target="_blank"}：了解如何建立和使用視覺化內容片段，作為電子郵件和電子郵件範本的可重複使用元件。
 
-### 新功能 {#new-features}
+### 最新功能 {#latest-features}
 
-* [影像轉 HTML 轉換器](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}：上傳電子郵件相容的 PNG/JPEG 影像檔案，此檔案會自動轉換為 HTML，以用於新電子郵件設計工具。
+* [模組](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}：存取模組的程式庫：可立即使用的完整結構化內容區塊，設計用於加速電子郵件組合併提升通訊的設計一致性。
+
+* [影像至HTML轉換工具](/help/marketo/product-docs/email-marketing/email-designer/feature-comparison.md){target="_blank"}：上傳符合規範的電子郵件PNG/JPEG影像檔案，該檔案會自動轉換成HTML，以便用於電子郵件Designer。
 
 * [品牌主題](/help/marketo/product-docs/email-marketing/email-designer/brands/brand-themes.md){target="_blank"}：在 Marketo Engage 內定義品牌主題。 樣式設定可以在電子郵件範本和其他電子郵件資產中重複使用及套用，以維持品牌一致性。
 
-* [範本匯入工具](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}：從傳統電子郵件編輯器匯入電子郵件範本，以建立和 Design Studio 中新電子郵件設計工具相容的範本。
-
-* [條件式內容](/help/marketo/product-docs/email-marketing/email-designer/conditional-content.md){target="_blank"}：新電子郵件設計工具的同等功能，可讓您在權杖之外實現電子郵件個人化。
+* [範本匯入工具](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}：從舊版電子郵件編輯器匯入電子郵件範本，以建立與Design Studio中的電子郵件Designer相容的範本。
 
 ## 常見問題集 {#faq}
 
-**傳統電子郵件編輯器將於何時棄用？**
+**何時將淘汰舊版電子郵件編輯器？**
 
-雖然傳統編輯器最終將被取代，但目前沒有特定日期。 但淘汰前會發出&#x200B;_個_&#x200B;個月的通知。
+雖然舊版電子郵件編輯器最終將被取代，但目前沒有特定日期。 棄用前會發出&#x200B;_個_&#x200B;個月的通知。
 
-**我可以在哪些方案中使用新的電子郵件設計工具電子郵件？**
+**我可以在哪些程式中使用電子郵件Designer電子郵件？**
 
-新的電子郵件設計工具電子郵件可在所有方案中使用 (互動式網路研討會方案除外)。 原地複製功能也可供使用。
+電子郵件Designer電子郵件可在所有程式中存取（互動式網路研討會程式為唯一例外）。 原地複製功能也可供使用。
 
-**我們現有的電子郵件範本在新的設計工具中是否可以運作？**
+**來自舊版編輯器的電子郵件範本是否適用於電子郵件Designer？**
 
-是的，但[需要先將其匯入](/help/marketo/product-docs/email-marketing/email-designer/import-template.md)。
+可以，但必須先匯入它們。 [瞭解如何進行](/help/marketo/product-docs/email-marketing/email-designer/import-template.md){target="_blank"}。
 
-**我是否可以輕鬆地將新的設計工具資產搬移至其他方案？**
+**我可以輕鬆地將電子郵件Designer資產移至其他程式嗎？**
 
-是的！
+是！
 
-**是否可以在新的電子郵件設計工具中透過 API 編輯資產？**
+**是否可以在電子郵件Designer中透過API編輯資產？**
 
-目前在新的電子郵件設計工具中不支援透過 API 編輯資產。
+電子郵件Designer目前不支援透過API編輯資產。
 
 **是否有辦法強制執行品牌化 (字型、標誌和顏色)？**
 
@@ -115,20 +115,20 @@ ht-degree: 89%
 
 **建立範本模組是否會使其更可自訂及可擴展？**
 
-是的，當然了，我們的WYSIWYG （所見即所得）編輯器更能提供自訂功能。
+是的，我們的WYSIWYG （所見即所得）編輯器可更自訂模組。
 
-**電子郵件範本建立流程在新設計工具中如何運作？ 是 WYSIWYG，還是需要 HTML 知識？**
+**電子郵件範本建立程式在電子郵件Designer中如何運作？ 是 WYSIWYG，還是需要 HTML 知識？**
 
-是所見即所得；不需要 HTML 知識。 您可以輕鬆地在設計工具中建立範本，減少對外部 Web 開發人員的需求。 不過，您仍可選擇透過 HTML 更新 CSS 及編輯個別區段。
+是所見即所得；不需要 HTML 知識。 您可以輕鬆地在Email Designer中建立範本，減少外部網頁開發人員的需求。 不過，您仍可選擇透過 HTML 更新 CSS 及編輯個別區段。
 
-**新的電子郵件設計工具是否支援 AMP 語言？**
+**電子郵件Designer是否支援AMP語言？**
 
-目前不支援 AMP。
+目前不支援AMP。
 
 **我如何辨別我們的 Marketo Engage 訂閱是否已遷移至 IMS (Adobe Admin Console)？**
 
 如果您透過 [Adobe Experience Cloud](https://experiencecloud.adobe.com/){target="_blank"} 登入 Marketo Engage，即表示您的訂閱已遷移。
 
-**哪些瀏覽器可以和新的電子郵件設計工具一起使用？**
+**哪些瀏覽器可以與電子郵件Designer搭配使用？**
 
-目前建議您使用 Google Chrome、Apple Safari、Microsoft Edge 或 Mozilla Firefox。
+我們建議目前使用Google Chrome、Apple Safari、Microsoft Edge或Mozilla Firefox。
