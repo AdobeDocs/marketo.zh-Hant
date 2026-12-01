@@ -4,7 +4,7 @@ title: 表面分析
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 93860bbe8ed1d8396c0d97692fe45609932cc060
+source-git-commit: 3b17378e0bddc10239dd9370ee0d6038312a4cd6
 workflow-type: tm+mt
 source-wordcount: '1250'
 ht-degree: 1%
@@ -142,9 +142,9 @@ Surface Insights包含數種問題。 您可用的功能取決於您的訂閱。
 - 「顯示網路研討會課程的每次成功成本。」
 - 「哪些計畫影響最大的管道？」
 
-### 潛在客戶資料庫 {#lead-database}
+### 人員/潛在客戶資料庫 {#database}
 
-- 「摘要我的銷售機會資料庫：可銷售的與選擇退出的與無效的。」
+- 「摘要我的資料庫：可銷售與選擇退出與無效。」
 - 「我的銷售機會來自何處？」
 - 「哪些來源的無效電子郵件率最差？」
 - 「過去12個月每月都有新的銷售機會。」
