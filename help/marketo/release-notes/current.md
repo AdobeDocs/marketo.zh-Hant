@@ -26,10 +26,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0785c266cefb455e6ae0d78426837de97bd552fc
+source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
 workflow-type: tm+mt
-source-wordcount: '608'
-ht-degree: 10%
+source-wordcount: '604'
+ht-degree: 9%
 ---
 # 發行說明： 2026年11月 {#release-notes-nov-26}
 
@@ -59,9 +59,9 @@ ht-degree: 10%
    <td> </td>
   </tr>
   <tr>
-   <td><strong>可觀察性技能</strong>：以淺顯的語言提出問題，以瞭解您的Marketo Engage環境中的活動（例如，是什麼改變了個人的欄位，為什麼行銷活動有或沒有採取行動，等等）。</td>
+   <td><strong>表面見解技能</strong>：以簡單的語言提出問題，以瞭解您的Marketo Engage資料。 探索報告和分析、調查資產和促銷活動使用情況等。</td>
    <td>已發行</td>
-   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/observability.md" target="_blank">可觀察性</a></td>
+   <td><a href="/help/marketo/product-docs/coworker-for-marketo/skills/surface-insights.md" target="_blank">表面分析</a></td>
   </tr>
   <tr>
    <td> </td>
