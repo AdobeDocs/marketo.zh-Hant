@@ -4,9 +4,9 @@ title: 可呼叫的代理程式
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: 44aea0fb30c2793856e910d7ecc638e2e661a6a9
+source-git-commit: bd5f1409b343f2825fa1d66fdf70bc2093514701
 workflow-type: tm+mt
-source-wordcount: '1930'
+source-wordcount: '1964'
 ht-degree: 1%
 ---
 # 可呼叫的代理程式 {#callable-agents}
@@ -98,7 +98,7 @@ ht-degree: 1%
 
 ### 另存為草稿或發佈 {#save-as-a-draft-or-publish}
 
-選取&#x200B;**[!UICONTROL Save]**&#x200B;將代理程式儲存為草稿。 草稿可以編輯，但無法作為Smart Campaign流程步驟使用。 當代理程式準備就緒時，選取&#x200B;**[!UICONTROL Save and publish]**。 Marketo Engage會提供代理程式作為流程步驟，並在確認發佈後傳回代理程式清單。 選取&#x200B;**[!UICONTROL Cancel]**&#x200B;以離開而不儲存。
+Select **[!UICONTROL Save]**&#x200B;將代理程式儲存為草稿。 草稿可以編輯，但無法作為Smart Campaign流程步驟使用。 代理程式就緒時Select **[!UICONTROL Save and publish]**。 Marketo Engage會提供代理程式作為流程步驟，並在確認發佈後傳回代理程式清單。 Select **[!UICONTROL Cancel]**&#x200B;離開而不儲存。
 
 | 狀態 | 含義 | 可用動作 |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ ht-degree: 1%
 
 ### 編輯、檢查使用情況或刪除 {#edit-check-usage-or-delete}
 
-- 在草稿上選取&#x200B;**[!UICONTROL Edit]**&#x200B;以變更。 **[!UICONTROL Save]**&#x200B;讓您停留在頁面上，並顯示「代理程式已儲存」確認。 您也可以選取&#x200B;**[!UICONTROL Save and publish]**、**[!UICONTROL Cancel]**&#x200B;或&#x200B;**[!UICONTROL Delete]**。
+- 要在草稿上變更Select **[!UICONTROL Edit]**。 **[!UICONTROL Save]**&#x200B;讓您停留在頁面上，並顯示「代理程式已儲存」確認。 您也可以選取&#x200B;**[!UICONTROL Save and publish]**、**[!UICONTROL Cancel]**&#x200B;或&#x200B;**[!UICONTROL Delete]**。
 - 已發佈的代理程式已凍結，因為Smart Campaigns可能取決於它們。 建立新代理以進行變更。
 - 在刪除代理程式或變更其行銷活動設定之前，請檢查&#x200B;**[!UICONTROL Used by]**&#x200B;以檢視哪些Smart Campaigns參考代理程式。
 - 當Smart Campaign仍使用代理程式時，您無法刪除代理程式。 從每個列出的行銷活動中移除代理程式的流程步驟，然後刪除代理程式。
@@ -140,7 +140,6 @@ ht-degree: 1%
 | 輸出欄位 | 1-20；每個都必須對應至可更新的潛在客戶欄位 |
 | 輸出欄位名稱 | 最多64個字元；字母、數字和底線；以字母或底線開頭；唯一 |
 | 輸出欄位指示 | 最多512個字元 |
-| 每個請求的潛在客戶 | 來自Marketo Engage最多1,000個銷售機會，以並行方式處理 |
 
 ## 內容篩選和資料處理 {#content-screening-and-data-handling}
 
@@ -157,6 +156,8 @@ ht-degree: 1%
 1. 代理程式會獨立處理每個銷售機會，並傳回已設定的輸出欄位。
 1. Marketo Engage會將結果寫入對應的潛在客戶欄位。 變更的欄位也會顯示為標準資料值變更活動。
 1. 行銷活動會移至下一個步驟。
+
+處理時間會因服務需求而異。 多餘的請求會排入佇列，而且處理速度可能會減慢，以便公平地管理所有客戶的需求。 在異常高的需求期間，可能會拒絕請求。
 
 處理為非同步。 流程步驟會等待結果，一直到Marketo Engage中的流程步驟等待視窗。 如果一個銷售機會失敗（例如，由於逾時），該銷售機會會收到錯誤活動，而其他銷售機會會繼續。 每個結果都會顯示在潛在客戶可呼叫代理程式的活動記錄中。
 
@@ -190,7 +191,7 @@ ht-degree: 1%
 | 您無法編輯已發佈的代理程式。 | 已發佈的代理程式已凍結。 建立新代理以進行變更。 |
 | 您無法刪除代理程式。 | 使用代理程式從每個列出的Smart Campaign中移除其流程步驟，然後刪除它。 |
 | 欄位名稱會回報為保留。 | 選擇不同的輸出欄位名稱，例如`qualificationReason`，然後再次儲存。 |
-| 有些潛在客戶會收到錯誤活動。 | 檢查潛在客戶的活動記錄。 個別的失敗（包括逾時或內容原則違規）不會影響其他銷售機會。 |
+| 有些潛在客戶會收到錯誤活動。 | 檢查潛在客戶的活動記錄，以取得錯誤詳細資訊。 發生錯誤的原因可能是逾時、內容原則違規或異常高的服務需求。 一個潛在客戶的失敗不會阻止處理其他潛在客戶。 |
 | 結果不是預期的。 | 讓指示更具體化、新增範例、調整欄位指示，然後使用一小部分潛在客戶再次測試。 |
 
 ## 後續步驟 {#next-steps}
