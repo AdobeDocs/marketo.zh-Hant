@@ -12,10 +12,10 @@ feature_v2:
     internal-label: Integrations
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '254'
-ht-degree: 6%
+source-wordcount: '251'
+ht-degree: 3%
 ---
 # 管理您的設定檔 {#manage-your-profile}
 
@@ -35,7 +35,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->您的電子郵件地址已設定為僅供檢視。 如果您也需要變更，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。
+>您的電子郵件地址已設定為僅供檢視。 如果您也需要變更，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
 
 您也可以在此區段中變更您的密碼。 本檔案將概述這些步驟。
 

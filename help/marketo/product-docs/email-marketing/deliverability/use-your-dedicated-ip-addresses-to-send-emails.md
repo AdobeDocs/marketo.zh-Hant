@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '452'
-ht-degree: 7%
+source-wordcount: '449'
+ht-degree: 5%
 ---
 # 使用您的專用 IP 位址傳送電子郵件 {#use-your-dedicated-ip-addresses-to-send-emails}
 
@@ -51,8 +51,8 @@ ht-degree: 7%
 
 >[!TIP]
 >
->保持資料庫整潔，以保持高傳遞能力。 [Adobe要求](https://www.adobe.com/tw/legal/terms/aup.html)客戶只傳送行銷通訊給已選擇加入/要求接收電子郵件的人員。 請勿傳送未經請求的電子郵件。
+>保持資料庫整潔，以保持高傳遞能力。 [Adobe要求](https://www.adobe.com/legal/terms/aup.html)客戶只傳送行銷通訊給已選擇加入/要求接收電子郵件的人員。 請勿傳送未經請求的電子郵件。
 
 >[!CAUTION]
 >
->如果您發現高跳出數或任何其他問題，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。 如需更集中的支援，以瞭解如何維護乾淨的資料庫並提高與計畫的互動程度，Marketo的電子郵件傳遞顧問可以參與自訂服務套件。
+>如果您發現高跳出數或任何其他問題，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。 如需更集中的支援，以瞭解如何維護乾淨的資料庫並提高與計畫的互動程度，Marketo的電子郵件傳遞顧問可以參與自訂服務套件。

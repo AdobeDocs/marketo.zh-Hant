@@ -19,10 +19,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 13%
+source-wordcount: '130'
+ht-degree: 8%
 ---
 # 編輯您的預設品牌化網域 {#edit-your-default-branding-domain}
 
@@ -56,4 +56,4 @@ ht-degree: 13%
 
 >[!NOTE]
 >
->如果您需要更新或移除現有的SSL，請連絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+>如果您需要更新或移除現有的SSL，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。

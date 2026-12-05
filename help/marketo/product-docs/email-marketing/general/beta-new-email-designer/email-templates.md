@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1769'
+source-wordcount: '1766'
 ht-degree: 4%
 ---
 # 電子郵件範本 {#email-templates}
@@ -44,7 +44,7 @@ ht-degree: 4%
 
 >[!PREREQUISITES]
 >
->若要存取新的電子郵件設計工具，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 [Marketo 支援](https://nation.marketo.com/t5/support/ct-p/Support)聯絡。
+>若要存取新的電子郵件設計工具，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 [Marketo 支援](https://experienceleague.adobe.com/support/v2/)聯絡。
 
 >[!NOTE]
 >
@@ -130,7 +130,7 @@ ht-degree: 4%
 
 1. 範例範本標籤預設為開啟。
 
-1. 選取您要使用的範本。
+1. Select範本。
 
    ![](assets/sample-templates-1.png)
 
@@ -160,7 +160,7 @@ ht-degree: 4%
 
    >[!TIP]
    >
-   >選取n:n欄元件以定義您選擇的欄數（介於3到10之間）。 您也可以移動欄下方的箭頭來定義每欄的寬度。
+   >Select n:n欄元件以定義您選擇的欄數（介於3到10之間）。 您也可以移動欄下方的箭頭來定義每欄的寬度。
 
    ![](assets/add-structure-and-content-1.png)
 
@@ -192,7 +192,7 @@ ht-degree: 4%
 
    >[!NOTE]
    >
-   >若要取代現有的影像，請選取該影像，然後在右側的[設定]索引標籤中按一下&#x200B;**選取資產**。
+   >若要取代現有的影像，請選取該影像，然後按一下右側[設定]索引標籤中的&#x200B;**Select資產**。
 
 ### 圖層、設定和樣式 {#layers-settings-styles}
 
@@ -202,15 +202,15 @@ ht-degree: 4%
 
 下列範例概述在由欄組成的結構元件內調整邊框間距和垂直對齊方式的步驟。
 
-1. 直接在畫布中選取結構元件中的欄，或使用左側顯示的&#x200B;_導覽樹狀結構_。
+1. 直接在畫布中Select結構元件中的欄，或使用左側顯示的&#x200B;_導覽樹狀結構_。
 
-1. 從欄工具列中，按一下&#x200B;_[!UICONTROL Select a column]_&#x200B;工具並選擇您要編輯的工具。
+1. 從欄工具列中，按一下&#x200B;_[!UICONTROL Select a column]_工具並選擇您要編輯的工具。
 
-   您也可以從結構樹中選取它。 該欄的可編輯引數會顯示在右側的&#x200B;_[!UICONTROL Settings]_&#x200B;和_[!UICONTROL Styles]_&#x200B;索引標籤中。
+   您也可以從結構樹中選取它。 該欄的可編輯引數會顯示在右側的&#x200B;_[!UICONTROL Settings]_和_[!UICONTROL Styles]_&#x200B;索引標籤中。
 
    ![](assets/layers-settings-styles-2.png)
 
-1. 若要編輯欄屬性，請按一下右側的&#x200B;_[!UICONTROL Styles]_&#x200B;標籤，並根據您的需求加以變更：
+1. 若要編輯欄屬性，請按一下右側的&#x200B;_[!UICONTROL Styles]_標籤，並根據您的需求加以變更：
 
    * 針對&#x200B;**[!UICONTROL Background]**，視需要變更背景顏色。
 
@@ -219,7 +219,7 @@ ht-degree: 4%
    * 針對&#x200B;**[!UICONTROL Alignment]**，選取&#x200B;_Top_、_Middle_&#x200B;或&#x200B;_Bottom_&#x200B;圖示。
    * 針對&#x200B;**[!UICONTROL Padding]**，定義所有邊的內距。
 
-     若要調整內距，請選取&#x200B;**[!UICONTROL Different padding for each side]**。 按一下&#x200B;_鎖定_&#x200B;圖示以中斷同步處理。
+     如果您要調整內距，請Select **[!UICONTROL Different padding for each side]**。 按一下&#x200B;_鎖定_&#x200B;圖示以中斷同步處理。
 
    * 展開&#x200B;**[!UICONTROL Advanced]**&#x200B;區段以定義欄的內嵌樣式。
 
@@ -233,7 +233,7 @@ ht-degree: 4%
 
 Token在新編輯器中的運作方式與舊版相同，但圖示看起來不同。 以下範例概述如何使用遞補文字新增名字代號。
 
-1. 選取文字元件。 將游標放在您要顯示權杖的位置，然後按一下&#x200B;**新增個人化**&#x200B;圖示。
+1. Select文字元件。 將游標放在您要顯示權杖的位置，然後按一下&#x200B;**新增個人化**&#x200B;圖示。
 
    ![](assets/personalize-content-1.png)
 
@@ -249,7 +249,7 @@ Token在新編輯器中的運作方式與舊版相同，但圖示看起來不同
    >
    >「遞補文字」是預設值的新編輯器辭彙。 範例：``{{lead.First Name:default=Friend}}``。 如果您選擇的欄位中沒有該人員的值，建議您這麼做。
 
-1. 設定您的遞補文字，然後按一下[新增]。**&#x200B;**
+1. 設定您的遞補文字，然後按一下[新增]。****
 
    ![](assets/personalize-content-4.png)
 
@@ -299,7 +299,7 @@ Token在新編輯器中的運作方式與舊版相同，但圖示看起來不同
 
   * 按一下即時檢視（眼睛）圖示，即可跨裝置預覽內容。
 
-  * 選取其中一個現成可用的裝置，或輸入自訂維度來預覽您的內容。
+  * Select其中一個現成可用的裝置，或輸入自訂維度來預覽您的內容。
 
 ### 更多選項 {#more-options}
 
@@ -307,7 +307,7 @@ Token在新編輯器中的運作方式與舊版相同，但圖示看起來不同
 
 ![](assets/more-options-1.png)
 
-* **重設範本**：選取此項可將視覺化電子郵件設計工具畫布清除為空白並重新啟動建立內容。
+* **重設範本**： Select會清除視覺化電子郵件設計工具畫布為空白並重新啟動建立內容。
 
 * **變更您的設計**：返回&#x200B;_設計您的範本_&#x200B;頁面。 從這裡，您可以按照[設計您的範本](#design-your-template)一節中的概述執行任何動作。
 
@@ -351,7 +351,7 @@ Token在新編輯器中的運作方式與舊版相同，但圖示看起來不同
 
   ![](assets/duplicate-email-templates-1.png)
 
-* 在&#x200B;_電子郵件範本_&#x200B;清單頁面中，按一下所需電子郵件範本的[更多動作]圖示（三個點），然後選擇[複製]。**&#x200B;**
+* 在&#x200B;_電子郵件範本_&#x200B;清單頁面中，按一下所需電子郵件範本的[更多動作]圖示（三個點），然後選擇[複製]。****
 
 在對話方塊中，輸入唯一名稱與選擇性說明。 完成時，按一下&#x200B;**複製**。
 

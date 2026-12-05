@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '134'
-ht-degree: 16%
+source-wordcount: '131'
+ht-degree: 11%
 ---
 # 將人員分割指派給工作區 {#assign-person-partitions-to-workspaces}
 
@@ -35,7 +35,7 @@ ht-degree: 16%
 
 >[!CAUTION]
 >
->工作區和人員分割區可能很複雜。 請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}以取得設定協助。
+>工作區和人員分割區可能很複雜。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}以取得設定協助。
 
 1. 在「我的Marketo」中，按一下「**[!UICONTROL Admin]**」。
 
@@ -45,7 +45,7 @@ ht-degree: 16%
 
    ![](assets/assign-person-partitions-to-workspaces-2.png)
 
-1. 選取您的工作區並按一下&#x200B;**[!UICONTROL Edit Workspace]**。
+1. Select您的工作區，然後按一下&#x200B;**[!UICONTROL Edit Workspace]**。
 
    ![](assets/assign-person-partitions-to-workspaces-3.png)
 

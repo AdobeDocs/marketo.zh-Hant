@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '191'
+source-wordcount: '188'
 ht-degree: 5%
 ---
 # 什麼是[!DNL Sales Connect]與[!DNL Highspot]整合？ {#what-is-the-sales-connect-and-highspot-integration}
@@ -36,7 +36,7 @@ ht-degree: 5%
 
 ## 正在啟用[!DNL Sales Connect]與[!DNL Highspot]整合 {#enabling-the-sales-connect-and-highspot-integration}
 
-如果您有興趣為團隊啟用[!DNL Highspot]整合，請聯絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support#)。
+如果您有興趣為團隊啟用[!DNL Highspot]整合，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/#)。
 
 ## 如何使用整合 {#how-to-use-the-integration}
 
@@ -50,6 +50,6 @@ ht-degree: 5%
 
 1. 輸入您的[!DNL Highspot]帳戶密碼並按一下&#x200B;**[!UICONTROL Sign In]**。
 
-1. 從[!DNL Highspot]中選取您要插入電子郵件或範本的內容，然後按一下&#x200B;**[!UICONTROL Add Content]**。
+1. Select您要插入電子郵件或範本的[!DNL Highspot]內容，然後按一下&#x200B;**[!UICONTROL Add Content]**。
 
 1. 內容會插入電子郵件或範本中。

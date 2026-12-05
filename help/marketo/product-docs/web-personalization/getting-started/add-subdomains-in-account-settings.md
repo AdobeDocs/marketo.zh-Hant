@@ -18,10 +18,10 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '156'
-ht-degree: 8%
+source-wordcount: '153'
+ht-degree: 4%
 ---
 # 在[!UICONTROL Account Settings]中新增子網域 {#add-subdomains-in-account-settings}
 
@@ -49,4 +49,4 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >如果您想要將&#x200B;_主要_&#x200B;網域新增至您的帳戶，請聯絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。
+   >如果您想要將&#x200B;_主要_&#x200B;網域新增至您的帳戶，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。

@@ -21,13 +21,11 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 306
-ht-degree: 3%
-
+source-wordcount: '303'
+ht-degree: 1%
 ---
-
 # Marketo 沙箱 {#marketo-sandbox}
 
 Marketo Engage沙箱是在生產環境中實作之前用於測試用途的額外例項。
@@ -51,7 +49,7 @@ Marketo Engage沙箱是在生產環境中實作之前用於測試用途的額外
 
 ## 執行個體複製 {#instance-copy}
 
-您可以提交支援案例，要求一次性執行個體副本以填滿沙箱。 不過，執行個體副本不會帶入&#x200B;_所有_。 如需詳細資料，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。
+您可以提交支援案例，要求一次性執行個體副本以填滿沙箱。 不過，執行個體副本不會帶入&#x200B;_所有_。 如需詳細資料，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
 
 >[!NOTE]
 >

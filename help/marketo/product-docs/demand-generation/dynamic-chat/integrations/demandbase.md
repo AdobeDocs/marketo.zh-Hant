@@ -13,13 +13,11 @@ feature_v2:
 subfeature_v2:
   - id: c942e9f6-ed06-481a-abdd-1195363d1452
     internal-label: Dynamic Chat
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 221
-ht-degree: 13%
-
+source-wordcount: '218'
+ht-degree: 10%
 ---
-
 # Demandbase {#demandbase}
 
 Demandbase 使用者可以在 Dynamic Chat 中使用 Demandbase 人員屬性進行對話目標選擇、條件式品牌化以及自訂路由。
@@ -38,13 +36,13 @@ Demandbase 使用者可以在 Dynamic Chat 中使用 Demandbase 人員屬性進�
 
 1. 在&#x200B;_整合名稱_&#x200B;下拉式清單中，選取&#x200B;**Adobe Dynamic Chat**。
 
-1. 選取&#x200B;**伺服器端**&#x200B;選項按鈕。
+1. Select **伺服器端**&#x200B;選項按鈕。
 
 1. 按一下&#x200B;**建立**。
 
 1. 使用&#x200B;_複製_&#x200B;圖示，複製頁面底部的API Token字串。
 
-1. 提交具有[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support)的票證，並提供API權杖字串以啟用Demandbase整合。
+1. 提交具有[Marketo支援](https://experienceleague.adobe.com/support/v2/)的票證，並提供API權杖字串以啟用Demandbase整合。
 
 >[!NOTE]
 >

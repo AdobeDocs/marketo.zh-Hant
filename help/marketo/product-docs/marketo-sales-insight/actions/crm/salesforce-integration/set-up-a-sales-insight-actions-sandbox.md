@@ -6,13 +6,11 @@ TQID: https://experienceleague.adobe.com/ZHly-bUFbbQwoOD-rheE4vfLCihBCplRjT0SNib
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 693
-ht-degree: 3%
-
+source-wordcount: '690'
+ht-degree: 2%
 ---
-
 # 設定銷售洞察動作沙箱 {#set-up-a-sales-insight-actions-sandbox}
 
 >[!NOTE]
@@ -41,9 +39,9 @@ ht-degree: 3%
 
 1. 瀏覽至&#x200B;**管理員**。
 
-1. 選取&#x200B;**銷售Insight**。
+1. Select **銷售Insight**。
 
-1. 選取&#x200B;**動作設定**。
+1. Select **動作設定**。
 
    >[!IMPORTANT]
    >
@@ -77,7 +75,7 @@ ht-degree: 3%
 
 ## 請求將您的Actions執行個體轉換為與您的Salesforce沙箱相容 {#request-your-actions-instance-be-converted}
 
-1. 請連絡[Marketo Engage支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}，要求將您新的Sales Insight Actions執行個體設定為與Salesforce Sandbox相容。
+1. 請連絡[Marketo Engage支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}，要求將您新的Sales Insight Actions執行個體設定為與Salesforce Sandbox相容。
 
 1. 嘗試使用toutapp.com/login頁面上的「使用Salesforce登入」按鈕登入，以測試所有專案皆已正確設定。
 

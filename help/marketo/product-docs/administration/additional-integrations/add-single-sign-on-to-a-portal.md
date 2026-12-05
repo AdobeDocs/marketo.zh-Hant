@@ -18,10 +18,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '621'
-ht-degree: 5%
+source-wordcount: '618'
+ht-degree: 4%
 ---
 # 將單一登入新增至入口網站 {#add-single-sign-on-to-a-portal}
 
@@ -73,15 +73,13 @@ SSO預設為停用。 請依照以下步驟啟用SAML並進行設定。
 
 1. 在「我的Marketo」中，按一下「**[!UICONTROL Admin]**」。
 
-   ![](assets/add-single-sign-on-to-a-portal-1.png)
-
 1. 按一下「**[!UICONTROL Single Sign-On]**」。
 
    ![](assets/add-single-sign-on-to-a-portal-2.png)
 
    >[!NOTE]
    >
-   >如果您在&#x200B;**[!UICONTROL Admin]**&#x200B;下沒有看到&#x200B;**[!UICONTROL Single Sign-On]**，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+   >如果您在&#x200B;**[!UICONTROL Admin]**&#x200B;下沒有看到&#x200B;**[!UICONTROL Single Sign-On]**，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
 
 1. 在&#x200B;**[!UICONTROL SAML Settings]**&#x200B;區段下，按一下&#x200B;**[!UICONTROL Edit]**。
 
@@ -95,7 +93,7 @@ SSO預設為停用。 請依照以下步驟啟用SAML並進行設定。
 
    ![](assets/add-single-sign-on-to-a-portal-5.png)
 
-1. 選取您的&#x200B;**[!UICONTROL Identity Provider Certificate]**&#x200B;檔案。
+1. Select您的&#x200B;**[!UICONTROL Identity Provider Certificate]**&#x200B;檔案。
 
    ![](assets/add-single-sign-on-to-a-portal-6.png)
 
