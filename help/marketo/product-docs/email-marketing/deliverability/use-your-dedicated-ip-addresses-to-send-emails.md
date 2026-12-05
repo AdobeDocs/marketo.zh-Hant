@@ -51,8 +51,8 @@ ht-degree: 5%
 
 >[!TIP]
 >
->保持資料庫整潔，以保持高傳遞能力。 [Adobe要求](https://www.adobe.com/legal/terms/aup.html)客戶只傳送行銷通訊給已選擇加入/要求接收電子郵件的人員。 請勿傳送未經請求的電子郵件。
+>保持資料庫整潔，以保持高傳遞能力。 [Adobe要求](https://www.adobe.com/tw/legal/terms/aup.html)客戶只傳送行銷通訊給已選擇加入/要求接收電子郵件的人員。 請勿傳送未經請求的電子郵件。
 
 >[!CAUTION]
 >
->如果您發現高跳出數或任何其他問題，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。 如需更集中的支援，以瞭解如何維護乾淨的資料庫並提高與計畫的互動程度，Marketo的電子郵件傳遞顧問可以參與自訂服務套件。
+>如果您發現高跳出數或任何其他問題，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。 如需更集中的支援，以瞭解如何維護乾淨的資料庫並提高與計畫的互動程度，Marketo的電子郵件傳遞顧問可以參與自訂服務套件。

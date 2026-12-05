@@ -35,7 +35,7 @@ ht-degree: 11%
 
 >[!CAUTION]
 >
->工作區和人員分割區可能很複雜。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}以取得設定協助。
+>工作區和人員分割區可能很複雜。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}以取得設定協助。
 
 1. 在「我的Marketo」中，按一下「**[!UICONTROL Admin]**」。
 

@@ -52,7 +52,7 @@ ht-degree: 14%
 >
 >* _設為主要網域_：將此設為主要網域，所有設為「預設」的現有未傳送電子郵件和所有新建立的電子郵件將預設為主要網域。 您可以[以每封電子郵件為基礎](/help/marketo/product-docs/administration/email-setup/add-multiple-branding-domains/overwrite-primary-domain-for-emails.md){target="_blank"}覆寫此專案。
 >
->* _產生SSL憑證_：您可以使用建立網域來建立安全通訊端層(SSL)。 第一個追蹤網域將啟動可能需要數小時的一次性基礎結構設定。 完成後，您將會收到通知，然後您可以設定第一個網域。 若要將SSL新增至您現有的網域，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+>* _產生SSL憑證_：您可以使用建立網域來建立安全通訊端層(SSL)。 第一個追蹤網域將啟動可能需要數小時的一次性基礎結構設定。 完成後，您將會收到通知，然後您可以設定第一個網域。 若要將SSL新增至您現有的網域，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
 ## 編輯現有網域的SSL
 
@@ -98,19 +98,19 @@ ht-degree: 14%
   </tr>
   <tr>
     <td><i>建立網域時遇到未預期的錯誤。 請聯絡支援以尋求協助。</i></td>
-    <td>發生非預期的錯誤。 收集記錄檔和錯誤詳細資料，並將問題升級至<a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Marketo支援</a>。</td>
+    <td>發生非預期的錯誤。 收集記錄檔和錯誤詳細資料，並將問題升級至<a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hant" target="_blank">Marketo支援</a>。</td>
   </tr>
 </tbody></table>
 
 ## 注意事項 {#things-to-note}
 
-* **網域與Marketo Engage的DNS對應**：在UI中新增網域之前，您必須[將CNAME對應到Marketo提供的網域](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
+* **網域與Marketo Engage的DNS對應**：在UI中新增網域之前，您必須[將CNAME對應到Marketo提供的網域](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
 
-* **自訂SSL**：如果您需要自訂SSL，請提交[支援票證](https://experienceleague.adobe.com/support/v2/){target="_blank"}。 請勿使用自助核取方塊來建立SSL。
+* **自訂SSL**：如果您需要自訂SSL，請提交[支援票證](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。 請勿使用自助核取方塊來建立SSL。
 
-* **預先存在的SSL**：新增網域時，系統會檢查預先存在的SSL （可能先前已手動建立）。 如果您遇到此驗證，請建立您的網域，而不選取SSL建立，並連絡[支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}以連線網域。
+* **預先存在的SSL**：新增網域時，系統會檢查預先存在的SSL （可能先前已手動建立）。 如果您遇到此驗證，請建立您的網域，而不選取SSL建立，並連絡[支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}以連線網域。
 
-* **刪除網域**：自動刪除網域&#x200B;**不會**&#x200B;刪除SSL憑證。 此護欄可防止使用者發生導致網站沒有SSL憑證的錯誤。 如果您確實要移除SSL憑證，[請連絡支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+* **刪除網域**：自動刪除網域&#x200B;**不會**&#x200B;刪除SSL憑證。 此護欄可防止使用者發生導致網站沒有SSL憑證的錯誤。 如果您確實要移除SSL憑證，[請連絡支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
 * 如果您新增的網域列為CNAME以外的任何專案，則新增更多品牌追蹤網域的功能將會鎖定。 您將需要編輯任何現有的網域，並確保它是CNAME記錄而不是（例如）A記錄。 「新增」按鈕只會動態檢查CNAME。
 

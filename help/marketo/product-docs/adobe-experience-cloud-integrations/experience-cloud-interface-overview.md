@@ -70,7 +70,7 @@ Adobe Experience Cloud 介面與 Adobe Experience Cloud 應用程式及服務的
 
 **我無法透過Experience Cloud介面登入[!DNL Marketo Engage]。 可能是什麼問題造成？**
 
-若您可以登入 Adobe Experience Cloud，但隨後看到「無法載入頁面」錯誤，則問題可能出在 [!DNL Marketo Engage] 方面。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)以取得協助。
+若您可以登入 Adobe Experience Cloud，但隨後看到「無法載入頁面」錯誤，則問題可能出在 [!DNL Marketo Engage] 方面。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以取得協助。
 
 **使用者歷史記錄、全域搜尋、Marketo 通知以及工作匣都到哪裡去了？**
 

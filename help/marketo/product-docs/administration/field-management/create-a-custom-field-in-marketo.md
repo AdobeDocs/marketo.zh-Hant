@@ -52,7 +52,7 @@ ht-degree: 8%
 
    >[!NOTE]
    >
-   >雖然您無法自行選取&#x200B;_公司_&#x200B;物件，但您可以聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}來要求它。
+   >雖然您無法自行選取&#x200B;_公司_&#x200B;物件，但您可以聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}來要求它。
 
 1. 選擇欄位&#x200B;_[!UICONTROL Type]_。 這會變更其在Marketo智慧清單和表單中的呈現方式。
 

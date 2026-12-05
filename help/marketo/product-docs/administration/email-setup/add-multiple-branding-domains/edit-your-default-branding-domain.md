@@ -56,4 +56,4 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->如果您需要更新或移除現有的SSL，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+>如果您需要更新或移除現有的SSL，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。

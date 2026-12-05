@@ -63,7 +63,7 @@ ht-degree: 2%
    >
    >* 「程式匯入」僅適用於已啟用「匯入程式」許可權之角色的使用者。 深入瞭解[管理使用者角色和許可權](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}。
    >
-   >* 若要將沙箱帳戶連線至您的即時訂閱，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+   >* 若要將沙箱帳戶連線至您的即時訂閱，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
 1. Select a Marketo **[!UICONTROL Subscription]**&#x200B;和要匯入的方案。 按一下「**[!UICONTROL Next]**」。
 

@@ -27,7 +27,7 @@ ht-degree: 3%
 
 >[!PREREQUISITES]
 >
->* 向Adobe帳戶團隊（您的帳戶管理員）確認已為您的Marketo Engage帳戶啟用MSI動作（如果您沒有帳戶管理員，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}）。
+>* 向Adobe帳戶團隊（您的帳戶管理員）確認已為您的Marketo Engage帳戶啟用MSI動作（如果您沒有帳戶管理員，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}）。
 >* 必須設定您的Marketo/Salesforce同步處理。
 
 <table>

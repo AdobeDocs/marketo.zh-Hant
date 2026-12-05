@@ -85,7 +85,7 @@ ht-degree: 82%
 
 完成此流程時，請通知您的行銷團隊。
 
-`4` **聯絡 [Adobe 支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}，以開始佈建 SSL 憑證的流程。**
+`4` **聯絡 [Adobe 支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}，以開始佈建 SSL 憑證的流程。**
 
 此流程可能需要最多 3 個工作天才能完成。
 
@@ -295,7 +295,7 @@ DMARC 有兩種比對類型：DKIM 比對和 SPF 比對。
 
   * 設定具品牌識別的 Return-Path 網域之 DMARC
 
-* 如果您透過專用IP從Marketo Engage傳送郵件，但尚未實作品牌傳迴路徑，或不確定您是否有，請開啟[Adobe支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}的票證。
+* 如果您透過專用IP從Marketo Engage傳送郵件，但尚未實作品牌傳迴路徑，或不確定您是否有，請開啟[Adobe支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}的票證。
 
 * 如果您是透過共用IP集區從Marketo Engage傳送郵件，您可以透過[在此套用](https://na-sjg.marketo.com/lp/marketoprivacydemo/Trusted-IP-Sending-Range-Program.html){target="_blank"}來檢視您是否符合信任的IP資格。 具品牌識別的 return-path 會免費提供給從 Marketo Engage 受信任的 IP 傳送的使用者。 如果此方案獲得核准，請聯繫 Adobe 支援部門來設定具品牌識別的 return-path。
 

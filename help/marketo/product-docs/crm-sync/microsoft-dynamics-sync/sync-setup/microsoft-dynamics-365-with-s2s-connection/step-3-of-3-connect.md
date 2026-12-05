@@ -34,7 +34,7 @@ ht-degree: 1%
 
 >[!IMPORTANT]
 >
->如果您要從基本驗證升級為[!DNL OAuth]，您必須聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)以取得更新其他引數的協助。 啟用此功能將暫時停止同步，直到輸入新憑證並重新啟用同步為止。 如果您想要恢復為舊的驗證模式，可以停用該功能（直到2022年4月）。
+>如果您要從基本驗證升級為[!DNL OAuth]，您必須聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以取得更新其他引數的協助。 啟用此功能將暫時停止同步，直到輸入新憑證並重新啟用同步為止。 如果您想要恢復為舊的驗證模式，可以停用該功能（直到2022年4月）。
 
 >[!NOTE]
 >

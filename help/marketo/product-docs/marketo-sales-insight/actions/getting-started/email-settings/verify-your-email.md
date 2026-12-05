@@ -41,4 +41,4 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->如果您沒有收到驗證電子郵件，請檢查您的垃圾郵件資料夾。 如果不在那裡，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
+>如果您沒有收到驗證電子郵件，請檢查您的垃圾郵件資料夾。 如果不在那裡，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。

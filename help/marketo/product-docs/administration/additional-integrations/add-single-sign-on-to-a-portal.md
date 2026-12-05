@@ -79,7 +79,7 @@ SSO預設為停用。 請依照以下步驟啟用SAML並進行設定。
 
    >[!NOTE]
    >
-   >如果您在&#x200B;**[!UICONTROL Admin]**&#x200B;下沒有看到&#x200B;**[!UICONTROL Single Sign-On]**，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+   >如果您在&#x200B;**[!UICONTROL Admin]**&#x200B;下沒有看到&#x200B;**[!UICONTROL Single Sign-On]**，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
 1. 在&#x200B;**[!UICONTROL SAML Settings]**&#x200B;區段下，按一下&#x200B;**[!UICONTROL Edit]**。
 

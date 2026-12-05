@@ -32,7 +32,7 @@ ht-degree: 86%
 
 >[!IMPORTANT]
 >
->由 Adobe Connect 所支援的互動式網路研討會功能已經和 Adobe Connect 內建整合。 您對互動式網路研討會的使用需遵守其他條款與條件。 檢閱您的合約，或[聯絡Adobe](https://experienceleague.adobe.com/support/v2/){target="_blank"}以查詢其他條款與條件。
+>由 Adobe Connect 所支援的互動式網路研討會功能已經和 Adobe Connect 內建整合。 您對互動式網路研討會的使用需遵守其他條款與條件。 檢閱您的合約，或[聯絡Adobe](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}以查詢其他條款與條件。
 
 ## 什麼是互動式網路研討會？ {#what-is-interactive-webinars}
 

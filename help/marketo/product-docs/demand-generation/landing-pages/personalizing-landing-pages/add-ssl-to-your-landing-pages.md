@@ -123,16 +123,16 @@ SSL （安全通訊端層）加密可讓您保護Marketo Engage執行個體所�
   </tr>
   <tr>
     <td><i>建立網域時遇到未預期的錯誤。 請聯絡支援以尋求協助。</i></td>
-    <td>發生非預期的錯誤。 請收集記錄檔和錯誤詳細資料，並將問題升級至<a href="https://experienceleague.adobe.com/support/v2/" target="_blank">Marketo支援</a>。</td>
+    <td>發生非預期的錯誤。 請收集記錄檔和錯誤詳細資料，並將問題升級至<a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hant" target="_blank">Marketo支援</a>。</td>
   </tr>
 </tbody></table>
 
 ## 注意事項 {#things-to-note}
 
-* **網域與Marketo Engage的DNS對應**：在UI中新增網域之前，您必須[將CNAME對應到Marketo提供的網域](https://experienceleague.adobe.com/en/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
+* **網域與Marketo Engage的DNS對應**：在UI中新增網域之前，您必須[將CNAME對應到Marketo提供的網域](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
 
-* **自訂SSL**：如果您需要自訂SSL，請提交[支援票證](https://experienceleague.adobe.com/support/v2/){target="_blank"}。 請勿使用自助核取方塊來建立SSL。
+* **自訂SSL**：如果您需要自訂SSL，請提交[支援票證](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。 請勿使用自助核取方塊來建立SSL。
 
-* **預先存在的SSL**：新增網域時，系統會檢查預先存在的SSL （可能之前已手動建立）。 如果您遇到此驗證，請在不選取SSL建立的情況下建立您的網域，我們會為您連線。 [連絡支援人員](https://experienceleague.adobe.com/support/v2/){target="_blank"}以取得其他詳細資訊或選項。
+* **預先存在的SSL**：新增網域時，系統會檢查預先存在的SSL （可能之前已手動建立）。 如果您遇到此驗證，請在不選取SSL建立的情況下建立您的網域，我們會為您連線。 [連絡支援人員](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}以取得其他詳細資訊或選項。
 
-* **刪除網域**：自動刪除網域&#x200B;**不會**&#x200B;刪除SSL憑證。 此護欄可防止使用者發生導致網站沒有SSL憑證的錯誤。 如果您確實要移除SSL憑證，[請連絡支援](https://experienceleague.adobe.com/support/v2/){target="_blank"}。
+* **刪除網域**：自動刪除網域&#x200B;**不會**&#x200B;刪除SSL憑證。 此護欄可防止使用者發生導致網站沒有SSL憑證的錯誤。 如果您確實要移除SSL憑證，[請連絡支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。

@@ -49,4 +49,4 @@ ht-degree: 4%
 
    >[!NOTE]
    >
-   >如果您想要將&#x200B;_主要_&#x200B;網域新增至您的帳戶，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
+   >如果您想要將&#x200B;_主要_&#x200B;網域新增至您的帳戶，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。

@@ -36,7 +36,7 @@ ht-degree: 5%
 
 ## 正在啟用[!DNL Sales Connect]與[!DNL Highspot]整合 {#enabling-the-sales-connect-and-highspot-integration}
 
-如果您有興趣為團隊啟用[!DNL Highspot]整合，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/#)。
+如果您有興趣為團隊啟用[!DNL Highspot]整合，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant#)。
 
 ## 如何使用整合 {#how-to-use-the-integration}
 

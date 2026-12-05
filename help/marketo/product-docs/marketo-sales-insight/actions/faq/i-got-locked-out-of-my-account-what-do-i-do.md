@@ -17,4 +17,4 @@ ht-degree: 34%
 ---
 # 我無法進入我的帳戶。 我該如何處理？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-目前，取得帳戶解除鎖定的唯一方式是連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/#)。
+目前，取得帳戶解除鎖定的唯一方式是連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant#)。

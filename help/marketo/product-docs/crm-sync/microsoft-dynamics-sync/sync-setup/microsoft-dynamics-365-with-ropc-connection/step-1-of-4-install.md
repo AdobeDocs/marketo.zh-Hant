@@ -25,7 +25,7 @@ ht-degree: 2%
 >[!CAUTION]
 >
 >* 初始同步處理完成之前，請勿啟用自訂實體同步處理。 初始同步完成後，您將會收到電子郵件通知。
->* 如果您為[!DNL Dynamics]同步處理啟用多重驗證(MFA)，您必須停用它才能讓[!DNL Dynamics]與Marketo正確同步。 如需其他資訊，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
+>* 如果您為[!DNL Dynamics]同步處理啟用多重驗證(MFA)，您必須停用它才能讓[!DNL Dynamics]與Marketo正確同步。 如需其他資訊，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 >[!NOTE]
 >

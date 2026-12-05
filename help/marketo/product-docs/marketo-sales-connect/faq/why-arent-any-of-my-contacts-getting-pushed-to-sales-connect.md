@@ -18,4 +18,4 @@ ht-degree: 12%
 ---
 # 為什麼我的連絡人沒有推送到[!DNL Sales Connect]？ {#why-arent-any-of-my-contacts-getting-pushed-to-sales-connect}
 
-如果沒有推播連絡人，則可能是您有無效的[!DNL Salesforce]連線。 前往您的[[!DNL Salesforce] 設定](https://toutapp.com/login)並中斷連線，然後重新連線。 請在20分鐘左右完全重設。 如果之後仍然為零，請[提交案例](https://experienceleague.adobe.com/support/v2/#)以支援服務。
+如果沒有推播連絡人，則可能是您有無效的[!DNL Salesforce]連線。 前往您的[[!DNL Salesforce] 設定](https://toutapp.com/login)並中斷連線，然後重新連線。 請在20分鐘左右完全重設。 如果之後仍然為零，請[提交案例](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant#)以支援服務。

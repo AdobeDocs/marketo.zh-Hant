@@ -47,7 +47,7 @@ ht-degree: 34%
 
 +++了解如何存取電子郵件設計工具
 
-若要存取Email Designer，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您的尚未移轉，請連絡Adobe客戶團隊（您的客戶經理）或[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
+若要存取Email Designer，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您的尚未移轉，請連絡Adobe客戶團隊（您的客戶經理）或[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 ### 新增使用者 {#add-users}
 

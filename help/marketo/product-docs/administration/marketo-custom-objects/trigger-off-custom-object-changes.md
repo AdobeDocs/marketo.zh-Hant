@@ -36,7 +36,7 @@ ht-degree: 6%
 >
 >* 作為觸發器，而非篩選器
 >
->連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)以啟用自訂物件變更觸發程式。
+>連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以啟用自訂物件變更觸發程式。
 
 在智慧行銷活動的智慧清單中，當自訂物件新增到人員或公司時，您可以觸發流量動作。 您也可以建立使用自訂物件中的&#x200B;_變更_&#x200B;作為觸發器的智慧清單。 例如，當課程名稱更新時，可使用它來傳送電子郵件。
 

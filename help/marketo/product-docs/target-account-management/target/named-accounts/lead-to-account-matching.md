@@ -58,11 +58,11 @@ Marketo銷售線索與帳戶的比對會遵循4個步驟的程式：
 
 >[!NOTE]
 >
->如果您使用Salesforce中的LeanData來執行銷售線索與帳戶的比對，Marketo會整合，以將這些符合專案同步至您的Marketo執行個體。 若要啟用該功能，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)瞭解如何設定以下的LeanData。
+>如果您使用Salesforce中的LeanData來執行銷售線索與帳戶的比對，Marketo會整合，以將這些符合專案同步至您的Marketo執行個體。 若要啟用該功能，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)瞭解如何設定以下的LeanData。
 
 ## 使用潛在客戶與帳戶比對的精益資料 {#using-leandata-for-lead-to-account-matching}
 
-在[Marketo支援](https://experienceleague.adobe.com/support/v2/)啟用您帳戶的LeanData後，請依照下列步驟進行設定。
+在[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)啟用您帳戶的LeanData後，請依照下列步驟進行設定。
 
 1. 在Salesforce中，按一下左側導覽中的&#x200B;**[!UICONTROL Setup Home]**。
 

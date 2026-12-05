@@ -27,7 +27,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->您的電子郵件地址已設定為僅供檢視。 如果您也需要變更，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)。
+>您的電子郵件地址已設定為僅供檢視。 如果您也需要變更，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 您也可以在此區段中變更您的密碼。 本檔案將概述這些步驟。
 

@@ -65,7 +65,7 @@ ht-degree: 0%
 **類別：**&#x200B;其他
 **訊息：**&#x200B;無法參考轉換的潛在客戶
 **發生狀況：**&#x200B;我們嘗試在連絡人和潛在客戶的最近活動記錄期間記錄到轉換的潛在客戶。 也看過這些推介詞。
-**疑難排解步驟：**&#x200B;請將此專案的任何執行個體回報給我們的[支援團隊](https://experienceleague.adobe.com/support/v2/)。
+**疑難排解步驟：**&#x200B;請將此專案的任何執行個體回報給我們的[支援團隊](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 <br> 
 

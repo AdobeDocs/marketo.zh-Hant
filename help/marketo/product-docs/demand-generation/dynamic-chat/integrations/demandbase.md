@@ -42,7 +42,7 @@ Demandbase 使用者可以在 Dynamic Chat 中使用 Demandbase 人員屬性進�
 
 1. 使用&#x200B;_複製_&#x200B;圖示，複製頁面底部的API Token字串。
 
-1. 提交具有[Marketo支援](https://experienceleague.adobe.com/support/v2/)的票證，並提供API權杖字串以啟用Demandbase整合。
+1. 提交具有[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)的票證，並提供API權杖字串以啟用Demandbase整合。
 
 >[!NOTE]
 >

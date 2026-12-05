@@ -99,7 +99,7 @@ MPI會計算您的所有機會是否都包含在Analytics中。 如果沒有，�
 
 ## 我想要使用自訂Salesforce機會欄位來報告收入，而不是使用標準Salesforce機會金額欄位。 MPI允許我這麼做嗎？ {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-是的。 只要欄位型別為貨幣，[Marketo支援](https://experienceleague.adobe.com/support/v2/)就能將Marketo的「機會金額」欄位重新對應到自訂Salesforce「機會」欄位。 由於MPI指向Marketo機會數量欄位，因此MPI可以使用重新對應的自訂Salesforce欄位中的資料。
+是的。 只要欄位型別為貨幣，[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)就能將Marketo的「機會金額」欄位重新對應到自訂Salesforce「機會」欄位。 由於MPI指向Marketo機會數量欄位，因此MPI可以使用重新對應的自訂Salesforce欄位中的資料。
 
 >[!NOTE]
 >

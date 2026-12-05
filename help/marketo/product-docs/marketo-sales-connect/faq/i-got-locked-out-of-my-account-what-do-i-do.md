@@ -18,4 +18,4 @@ ht-degree: 29%
 ---
 # 我無法進入我的帳戶。 我該如何處理？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-如果您超過登入嘗試次數，您的帳戶將被鎖定。 請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/#)以取得解除鎖定協助。
+如果您超過登入嘗試次數，您的帳戶將被鎖定。 請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant#)以取得解除鎖定協助。

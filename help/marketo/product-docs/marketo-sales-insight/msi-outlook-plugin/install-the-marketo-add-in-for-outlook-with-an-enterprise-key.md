@@ -21,7 +21,7 @@ ht-degree: 1%
 ---
 # 使用企業金鑰安裝適用於[!DNL Outlook]的Marketo增益集 {#install-the-marketo-add-in-for-outlook-with-an-enterprise-key}
 
-很多時候，銷售代表在他們的筆記型電腦上沒有管理許可權，而他們的IT團隊負責從遠端安裝所有軟體。 您可以使用企業金鑰以這種方式安裝適用於Outlook的Marketo增益集，該金鑰位於「管理員」的「銷售Insight」區段。 如果您沒有看到[檢視企業索引鍵]按鈕，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/)以啟用它。
+很多時候，銷售代表在他們的筆記型電腦上沒有管理許可權，而他們的IT團隊負責從遠端安裝所有軟體。 您可以使用企業金鑰以這種方式安裝適用於Outlook的Marketo增益集，該金鑰位於「管理員」的「銷售Insight」區段。 如果您沒有看到[檢視企業索引鍵]按鈕，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以啟用它。
 
 >[!PREREQUISITES]
 >
