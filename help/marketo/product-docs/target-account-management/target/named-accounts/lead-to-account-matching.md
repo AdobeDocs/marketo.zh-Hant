@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '496'
-ht-degree: 5%
+source-wordcount: '490'
+ht-degree: 2%
 ---
 # 商機與帳戶配對 {#lead-to-account-matching}
 
@@ -58,11 +58,11 @@ Marketo銷售線索與帳戶的比對會遵循4個步驟的程式：
 
 >[!NOTE]
 >
->如果您使用Salesforce中的LeanData來執行銷售線索與帳戶的比對，Marketo會整合，以將這些符合專案同步至您的Marketo執行個體。 若要啟用該功能，請聯絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)瞭解如何設定以下的LeanData。
+>如果您使用Salesforce中的LeanData來執行銷售線索與帳戶的比對，Marketo會整合，以將這些符合專案同步至您的Marketo執行個體。 若要啟用該功能，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)瞭解如何設定以下的LeanData。
 
 ## 使用潛在客戶與帳戶比對的精益資料 {#using-leandata-for-lead-to-account-matching}
 
-在[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)啟用您帳戶的LeanData後，請依照下列步驟進行設定。
+在[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)啟用您帳戶的LeanData後，請依照下列步驟進行設定。
 
 1. 在Salesforce中，按一下左側導覽中的&#x200B;**[!UICONTROL Setup Home]**。
 

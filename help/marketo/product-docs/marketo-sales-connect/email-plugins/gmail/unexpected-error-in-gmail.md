@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: ab9cc269-26ac-5c58-b645-e0736aefe9f3
     internal-label: Marketo Sales Connect
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 18%
+source-wordcount: '94'
+ht-degree: 11%
 ---
 # Gmail 中出現非預期的錯誤 {#unexpected-error-in-gmail}
 
@@ -26,4 +26,4 @@ ht-degree: 18%
 
 1. 中斷連線後，按一下&#x200B;**[!UICONTROL Connect to Google]**。
 
-   重新連線後，請返回Gmail並重新整理您的頁面，然後嘗試再次傳送電子郵件。 如果仍然無法運作，請[提交票證](https://nation.marketo.com/t5/Support/ct-p/Support)給我們的支援團隊。
+   重新連線後，請返回Gmail並重新整理您的頁面，然後嘗試再次傳送電子郵件。 如果仍然無法運作，請[提交票證](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)給我們的支援團隊。

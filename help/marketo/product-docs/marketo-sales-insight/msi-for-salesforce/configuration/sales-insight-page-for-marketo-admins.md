@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '376'
-ht-degree: 3%
+source-wordcount: '373'
+ht-degree: 2%
 ---
 # Marketo管理員的[!DNL Sales Insight]頁面 {#sales-insight-page-for-marketo-admins}
 
@@ -58,11 +58,11 @@ Marketo管理員在[!DNL Sales Insight]中擁有特定許可權。 瞭解以下�
 
    ![](assets/five.png)
 
-1. 選取您要用於星星的欄位。
+1. Select您要用於星星的欄位。
 
    ![](assets/six.png)
 
-1. 選取您要用於火焰的欄位。
+1. Select您要用於火焰的欄位。
 
    ![](assets/seven.png)
 
@@ -101,7 +101,7 @@ Marketo管理員在[!DNL Sales Insight]中擁有特定許可權。 瞭解以下�
 
 **權杖到期日：**
 
-權杖有效期限可在「功能管理員」中控制。 若要啟用/停用此功能，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。 啟用後，所有Marketo Token都會在10分鐘內過期。 停用後，Marketo代號將不會過期。
+權杖有效期限可在「功能管理員」中控制。 若要啟用/停用此功能，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。 啟用後，所有Marketo Token都會在10分鐘內過期。 停用後，Marketo代號將不會過期。
 
 在啟用權杖到期之前產生的Token沒有可驗證的到期時間，因此即使目前啟用該功能，也不會到期。
 

@@ -16,10 +16,10 @@ feature_v2:
 subfeature_v2:
   - id: edda586e-0147-48f2-b791-992622a00783
     internal-label: Landing pages
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '867'
-ht-degree: 14%
+source-wordcount: '855'
+ht-degree: 10%
 ---
 # 新增 SSL 至您的登陸頁面 {#add-ssl-to-your-landing-pages}
 
@@ -41,11 +41,11 @@ SSL （安全通訊端層）加密可讓您保護Marketo Engage執行個體所�
 
    ![](assets/add-ssl-to-your-landing-pages-1.png)
 
-1. 從樹狀結構中選取&#x200B;**登陸頁面**。 在&#x200B;**規則**&#x200B;標籤中，按一下&#x200B;**新增**&#x200B;下拉式清單，然後選取&#x200B;**新增網域別名**。
+1. 來自樹狀結構的Select **登陸頁面**。 在&#x200B;**規則**&#x200B;標籤中，按一下&#x200B;**新增**&#x200B;下拉式清單，然後選取&#x200B;**新增網域別名**。
 
    ![](assets/add-ssl-to-your-landing-pages-2.png)
 
-1. 輸入您的&#x200B;_網域別名_&#x200B;和&#x200B;_預設頁面_。 選取&#x200B;**產生SSL憑證**&#x200B;核取方塊。 完成時，按一下&#x200B;**建立**。
+1. 輸入您的&#x200B;_網域別名_&#x200B;和&#x200B;_預設頁面_。 Select **產生SSL憑證**&#x200B;核取方塊。 完成時，按一下&#x200B;**建立**。
 
    ![](assets/add-ssl-to-your-landing-pages-3.png)
 
@@ -63,7 +63,7 @@ SSL （安全通訊端層）加密可讓您保護Marketo Engage執行個體所�
    >
    >如有需要，您也可以在此處修改網域名稱（需要有效的網域）。
 
-1. 選取「產生SSL憑證」核取方塊，然後按一下「儲存」。
+1. Select「產生SSL憑證」核取方塊，然後按一下「儲存」。
 
    ![](assets/add-ssl-to-your-landing-pages-5.png)
 
@@ -79,7 +79,7 @@ SSL （安全通訊端層）加密可讓您保護Marketo Engage執行個體所�
 
 1. 在頁面上，選取頂端的&#x200B;**[!UICONTROL Rules]**&#x200B;索引標籤。
 
-1. 選取您要編輯的網域別名列，然後按一下頂端的&#x200B;**[!UICONTROL Add SSL]**。
+1. Select您要編輯的網域別名列，然後按一下頂端的&#x200B;**[!UICONTROL Add SSL]**。
 
    ![管理區域 — 整合>登陸頁面 — 規則標籤 — 選取網域別名](./assets/admin-landing-pages-rules-add-ssl.png){width="800" zoomable="yes"}
 
@@ -123,7 +123,7 @@ SSL （安全通訊端層）加密可讓您保護Marketo Engage執行個體所�
   </tr>
   <tr>
     <td><i>建立網域時遇到未預期的錯誤。 請聯絡支援以尋求協助。</i></td>
-    <td>發生非預期的錯誤。 請收集記錄檔和錯誤詳細資料，並將問題升級至<a href="https://nation.marketo.com/t5/support/ct-p/Support" target="_blank">Marketo支援</a>。</td>
+    <td>發生非預期的錯誤。 請收集記錄檔和錯誤詳細資料，並將問題升級至<a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hant" target="_blank">Marketo支援</a>。</td>
   </tr>
 </tbody></table>
 
@@ -131,8 +131,8 @@ SSL （安全通訊端層）加密可讓您保護Marketo Engage執行個體所�
 
 * **網域與Marketo Engage的DNS對應**：在UI中新增網域之前，您必須[將CNAME對應到Marketo提供的網域](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/getting-started/initial-setup/setup-steps#customize-your-landing-page-urls-with-a-cname){target="_blank"}。
 
-* **自訂SSL**：如果您需要自訂SSL，請提交[支援票證](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。 請勿使用自助核取方塊來建立SSL。
+* **自訂SSL**：如果您需要自訂SSL，請提交[支援票證](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。 請勿使用自助核取方塊來建立SSL。
 
-* **預先存在的SSL**：新增網域時，系統會檢查預先存在的SSL （可能之前已手動建立）。 如果您遇到此驗證，請在不選取SSL建立的情況下建立您的網域，我們會為您連線。 [連絡支援人員](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}以取得其他詳細資訊或選項。
+* **預先存在的SSL**：新增網域時，系統會檢查預先存在的SSL （可能之前已手動建立）。 如果您遇到此驗證，請在不選取SSL建立的情況下建立您的網域，我們會為您連線。 [連絡支援人員](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}以取得其他詳細資訊或選項。
 
-* **刪除網域**：自動刪除網域&#x200B;**不會**&#x200B;刪除SSL憑證。 此護欄可防止使用者發生導致網站沒有SSL憑證的錯誤。 如果您確實要移除SSL憑證，[請連絡支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+* **刪除網域**：自動刪除網域&#x200B;**不會**&#x200B;刪除SSL憑證。 此護欄可防止使用者發生導致網站沒有SSL憑證的錯誤。 如果您確實要移除SSL憑證，[請連絡支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。

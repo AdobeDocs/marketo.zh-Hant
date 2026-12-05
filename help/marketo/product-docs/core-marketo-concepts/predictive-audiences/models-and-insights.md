@@ -15,10 +15,10 @@ topic_v2:
     internal-label: Data quality
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '227'
-ht-degree: 5%
+source-wordcount: '224'
+ht-degree: 2%
 ---
 # 模型和洞察 {#models-and-insights}
 
@@ -34,7 +34,7 @@ ht-degree: 5%
 
 ![影像1](assets/models-and-insights-1.png)
 
-* **訓練狀態**：指出您的模型是否正在主動訓練（改善預測）。 每兩週自動進行訓練。 任何&#x200B;_處理_&#x200B;的模型最多可能需要24小時才能完成。 如需任何&#x200B;_失敗_&#x200B;的模型，請聯絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+* **訓練狀態**：指出您的模型是否正在主動訓練（改善預測）。 每兩週自動進行訓練。 任何&#x200B;_處理_&#x200B;的模型最多可能需要24小時才能完成。 如需任何&#x200B;_失敗_&#x200B;的模型，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 * **評分狀態**：指出您的模型是否正在主動計算方案成員的預測（可能性百分比）。
 * **效能**：根據資料完整性和資料品質將模型狀況分類（請參閱下文）。
 * **資料完整性**：存在/完成的資料屬性百分比。

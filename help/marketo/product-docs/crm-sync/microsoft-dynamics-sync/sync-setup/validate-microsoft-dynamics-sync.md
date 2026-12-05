@@ -17,16 +17,16 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '262'
-ht-degree: 5%
+source-wordcount: '259'
+ht-degree: 2%
 ---
 # 驗證[!DNL Microsoft Dynamics]同步 {#validate-microsoft-dynamics-sync}
 
 >[!CAUTION]
 >
->如果您為[!DNL Dynamics]同步處理啟用多重驗證(MFA)，您必須停用它才能讓[!DNL Dynamics]與Marketo正確同步。 如需其他資訊，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。
+>如果您為[!DNL Dynamics]同步處理啟用多重驗證(MFA)，您必須停用它才能讓[!DNL Dynamics]與Marketo正確同步。 如需其他資訊，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 ## 在Marketo中執行驗證同步 {#run-validate-sync-in-marketo}
 

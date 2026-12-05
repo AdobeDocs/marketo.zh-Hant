@@ -14,10 +14,10 @@ feature_v2:
     internal-label: Database
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '627'
-ht-degree: 4%
+source-wordcount: '624'
+ht-degree: 3%
 ---
 # 銷售洞察動作管理員設定指南 {#sales-insight-actions-admin-setup-guide}
 
@@ -27,7 +27,7 @@ ht-degree: 4%
 
 >[!PREREQUISITES]
 >
->* 向Adobe帳戶團隊（您的帳戶管理員）確認已為您的Marketo Engage帳戶啟用MSI動作（如果您沒有帳戶管理員，請聯絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}）。
+>* 向Adobe帳戶團隊（您的帳戶管理員）確認已為您的Marketo Engage帳戶啟用MSI動作（如果您沒有帳戶管理員，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}）。
 >* 必須設定您的Marketo/Salesforce同步處理。
 
 <table>
@@ -75,7 +75,7 @@ ht-degree: 4%
    >
    >如果您在整合資訊卡片上未看到使用者端ID和使用者端密碼，請邀請第一位使用者來啟動您的動作執行個體，然後您就會看到使用者端ID和使用者端密碼出現。
 
-1. 按一下&#x200B;**銷售Insight**，然後按一下&#x200B;**動作設定**。 從要邀請的Marketo管理員清單中選取，然後按一下&#x200B;**傳送邀請**。
+1. 按一下&#x200B;**銷售Insight**，然後按一下&#x200B;**動作設定**。 從Select管理員清單中選取Marketo以邀請並按一下&#x200B;**傳送邀請**。
 
    ![](assets/msi-actions-admin-guide-2.png)
 

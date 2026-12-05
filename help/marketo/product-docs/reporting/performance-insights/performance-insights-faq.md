@@ -23,13 +23,11 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 1388
-ht-degree: 1%
-
+source-wordcount: '1385'
+ht-degree: 0%
 ---
-
 # [!UICONTROL Performance Insights]常見問題集 {#performance-insights-faq}
 
 ## [!UICONTROL Engagement]索引標籤中「success」的定義是什麼？ {#what-is-the-definition-of-success-in-the-engagement-tab}
@@ -101,7 +99,7 @@ MPI會計算您的所有機會是否都包含在Analytics中。 如果沒有，�
 
 ## 我想要使用自訂Salesforce機會欄位來報告收入，而不是使用標準Salesforce機會金額欄位。 MPI允許我這麼做嗎？ {#i-want-to-use-a-custom-salesforce-opportunity-field-for-revenue-reporting-instead-of-the-standard-salesforce-opportunity-amount-field-will-mpi-allow-me-to-do-that}
 
-是的。 只要欄位型別為貨幣，[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)就能將Marketo的「機會金額」欄位重新對應到自訂Salesforce「機會」欄位。 由於MPI指向Marketo機會數量欄位，因此MPI可以使用重新對應的自訂Salesforce欄位中的資料。
+是的。 只要欄位型別為貨幣，[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)就能將Marketo的「機會金額」欄位重新對應到自訂Salesforce「機會」欄位。 由於MPI指向Marketo機會數量欄位，因此MPI可以使用重新對應的自訂Salesforce欄位中的資料。
 
 >[!NOTE]
 >

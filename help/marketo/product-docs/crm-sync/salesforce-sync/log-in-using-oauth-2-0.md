@@ -18,10 +18,10 @@ subfeature_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 115ae737bd08722278cb207b24827e109bb259bf
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '663'
-ht-degree: 3%
+source-wordcount: '660'
+ht-degree: 1%
 ---
 # 使用 OAuth 2.0 登入 {#log-in-using-oauth-2-0}
 
@@ -53,7 +53,7 @@ Salesforce使用OAuth通訊協定，讓應用程式的使用者能夠安全存�
 
    ![](assets/log-in-using-oauth-4.png)
 
-1. 展開&#x200B;**API （啟用OAuth設定）**&#x200B;區段並選取&#x200B;**[!UICONTROL Enable OAuth]**&#x200B;核取方塊。 針對&#x200B;_回撥URL_，請輸入`https://app.marketo.com/salesforce/getSfdcOAuthTokensRedirect`。 選取所有可用的OAuth範圍，然後按一下向右箭頭以新增它們。
+1. 展開&#x200B;**API （啟用OAuth設定）**&#x200B;區段並選取&#x200B;**[!UICONTROL Enable OAuth]**&#x200B;核取方塊。 針對&#x200B;_回撥URL_，請輸入`https://app.marketo.com/salesforce/getSfdcOAuthTokensRedirect`。 Select所有可用的OAuth範圍，然後按一下向右箭頭以新增它們。
 
    ![](assets/log-in-using-oauth-5.png)
 
@@ -105,7 +105,7 @@ Salesforce使用OAuth通訊協定，讓應用程式的使用者能夠安全存�
 
    >[!CAUTION]
    >
-   >如果您看到使用者名稱/密碼/權杖欄位，而不是「使用Salesforce登入」按鈕，表示您的Marketo訂閱已啟用基本驗證。 請參考[使用基本驗證設定Marketo](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}。 使用一組憑證開始同步後，Salesforce憑證或訂閱即無法切換。 若要設定Oauth 2.0以進行Salesforce驗證，請連絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+   >如果您看到使用者名稱/密碼/權杖欄位，而不是「使用Salesforce登入」按鈕，表示您的Marketo訂閱已啟用基本驗證。 請參考[使用基本驗證設定Marketo](/help/marketo/product-docs/crm-sync/salesforce-sync/setup/enterprise-unlimited-edition/step-3-of-3-connect-marketo-and-salesforce-enterprise-unlimited.md){target="_blank"}。 使用一組憑證開始同步後，Salesforce憑證或訂閱即無法切換。 若要設定Oauth 2.0以進行Salesforce驗證，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
 1. 隨即顯示包含Salesforce登入頁面的快顯視窗。 輸入「Marketo同步使用者」認證並登入。
 

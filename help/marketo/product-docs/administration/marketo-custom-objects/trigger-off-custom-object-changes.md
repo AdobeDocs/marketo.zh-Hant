@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '199'
-ht-degree: 9%
+source-wordcount: '196'
+ht-degree: 6%
 ---
 # 觸發自訂物件變更 {#trigger-off-custom-object-changes}
 
@@ -36,7 +36,7 @@ ht-degree: 9%
 >
 >* 作為觸發器，而非篩選器
 >
->連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)以啟用自訂物件變更觸發程式。
+>連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以啟用自訂物件變更觸發程式。
 
 在智慧行銷活動的智慧清單中，當自訂物件新增到人員或公司時，您可以觸發流量動作。 您也可以建立使用自訂物件中的&#x200B;_變更_&#x200B;作為觸發器的智慧清單。 例如，當課程名稱更新時，可使用它來傳送電子郵件。
 

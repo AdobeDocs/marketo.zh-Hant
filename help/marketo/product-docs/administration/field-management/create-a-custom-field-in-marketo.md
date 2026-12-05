@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '192'
-ht-degree: 12%
+source-wordcount: '189'
+ht-degree: 8%
 ---
 # 在 Marketo 中建立自訂欄位 {#create-a-custom-field-in-marketo}
 
@@ -52,7 +52,7 @@ ht-degree: 12%
 
    >[!NOTE]
    >
-   >雖然您無法自行選取&#x200B;_公司_&#x200B;物件，但您可以聯絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}來要求它。
+   >雖然您無法自行選取&#x200B;_公司_&#x200B;物件，但您可以聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}來要求它。
 
 1. 選擇欄位&#x200B;_[!UICONTROL Type]_。 這會變更其在Marketo智慧清單和表單中的呈現方式。
 

@@ -21,10 +21,10 @@ feature_v2:
 subfeature_v2:
   - id: ffdd6159-0e10-4a57-8021-94e93bab8183
     internal-label: Event programs
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 87%
+source-wordcount: '552'
+ht-degree: 86%
 ---
 # 互動式網路研討會概觀 {#interactive-webinars-overview}
 
@@ -32,7 +32,7 @@ ht-degree: 87%
 
 >[!IMPORTANT]
 >
->由 Adobe Connect 所支援的互動式網路研討會功能已經和 Adobe Connect 內建整合。 您對互動式網路研討會的使用需遵守其他條款與條件。 檢閱您的合約，或[聯絡Adobe](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}以查詢其他條款與條件。
+>由 Adobe Connect 所支援的互動式網路研討會功能已經和 Adobe Connect 內建整合。 您對互動式網路研討會的使用需遵守其他條款與條件。 檢閱您的合約，或[聯絡Adobe](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}以查詢其他條款與條件。
 
 ## 什麼是互動式網路研討會？ {#what-is-interactive-webinars}
 

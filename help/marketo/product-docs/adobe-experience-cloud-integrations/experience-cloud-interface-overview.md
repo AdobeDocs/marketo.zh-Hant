@@ -1,5 +1,5 @@
 ---
-description: 瞭解在單一執行個體中提供Marketo Engage的Adobe Experience Cloud介面和Unified Shell。 用它來登入、在Adobe產品之間切換，以及存取說明和通知。
+description: 瞭解可在單一執行個體中提供Marketo Engage的Adobe Experience Cloud介面和Unified Shell。 用它來登入、在Adobe產品之間切換，以及存取說明和通知。
 title: Adobe Experience Cloud 介面概觀
 exl-id: 7aaf6926-c921-4182-a8ef-d594643a5c1c
 feature: Integrations
@@ -17,13 +17,11 @@ feature_v2:
 subfeature_v2:
   - id: d1956f52-ecfd-4e01-8941-47af238acb0d
     internal-label: Help center
-source-git-commit: a526f0bf4cbdf888b1c4462ba35dd2bc92316527
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: 312
-ht-degree: 55%
-
+source-wordcount: '309'
+ht-degree: 53%
 ---
-
 # Adobe Experience Cloud 介面概觀 {#adobe-experience-cloud-interface-overview}
 
 Adobe Experience Cloud 介面與 Adobe Experience Cloud 應用程式及服務的「shell」外觀保持一致。 但是，這不僅僅是新設計。 這是一種單頁應用程式，可在單一執行個體中提供使用者體驗。
@@ -72,7 +70,7 @@ Adobe Experience Cloud 介面與 Adobe Experience Cloud 應用程式及服務的
 
 **我無法透過Experience Cloud介面登入[!DNL Marketo Engage]。 可能是什麼問題造成？**
 
-若您可以登入 Adobe Experience Cloud，但隨後看到「無法載入頁面」錯誤，則問題可能出在 [!DNL Marketo Engage] 方面。 請連絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support)以取得協助。
+若您可以登入 Adobe Experience Cloud，但隨後看到「無法載入頁面」錯誤，則問題可能出在 [!DNL Marketo Engage] 方面。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以取得協助。
 
 **使用者歷史記錄、全域搜尋、Marketo 通知以及工作匣都到哪裡去了？**
 

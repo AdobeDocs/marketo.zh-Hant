@@ -10,11 +10,11 @@ product_v2:
 feature_v2:
   - id: 412786a7-b8da-5b9d-8c3f-2539a3faad9f
     internal-label: Sales Insight Actions
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '67'
-ht-degree: 32%
+source-wordcount: '64'
+ht-degree: 34%
 ---
 # 我無法進入我的帳戶。 我該如何處理？ {#i-got-locked-out-of-my-account-what-do-i-do}
 
-目前，取得帳戶解除鎖定的唯一方式是連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support#)。
+目前，取得帳戶解除鎖定的唯一方式是連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant#)。

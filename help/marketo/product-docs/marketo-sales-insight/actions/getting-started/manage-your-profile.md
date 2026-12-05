@@ -4,10 +4,10 @@ title: 管理您的設定檔
 product_v2:
   - id: b27e5950-9033-45ac-9f86-eb22e567f615
     internal-label: Marketo Engage
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '279'
-ht-degree: 4%
+source-wordcount: '276'
+ht-degree: 2%
 ---
 # 管理您的設定檔 {#manage-your-profile}
 
@@ -27,7 +27,7 @@ ht-degree: 4%
 
 >[!NOTE]
 >
->您的電子郵件地址已設定為僅供檢視。 如果您也需要變更，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。
+>您的電子郵件地址已設定為僅供檢視。 如果您也需要變更，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 您也可以在此區段中變更您的密碼。 本檔案將概述這些步驟。
 

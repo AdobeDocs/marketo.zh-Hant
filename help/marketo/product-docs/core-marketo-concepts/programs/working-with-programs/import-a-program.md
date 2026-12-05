@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1890727c45729d801a123686fc3ffc102b76048e
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '558'
-ht-degree: 4%
+source-wordcount: '555'
+ht-degree: 2%
 ---
 # 匯入方案 {#import-a-program}
 
@@ -63,9 +63,9 @@ ht-degree: 4%
    >
    >* 「程式匯入」僅適用於已啟用「匯入程式」許可權之角色的使用者。 深入瞭解[管理使用者角色和許可權](/help/marketo/product-docs/administration/users-and-roles/managing-user-roles-and-permissions.md){target="_blank"}。
    >
-   >* 若要將沙箱帳戶連線至您的即時訂閱，請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+   >* 若要將沙箱帳戶連線至您的即時訂閱，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
-1. 選取Marketo **[!UICONTROL Subscription]**&#x200B;和要匯入的方案。 按一下「**[!UICONTROL Next]**」。
+1. Select a Marketo **[!UICONTROL Subscription]**&#x200B;和要匯入的方案。 按一下「**[!UICONTROL Next]**」。
 
    ![](assets/import-a-program-3.png)
 

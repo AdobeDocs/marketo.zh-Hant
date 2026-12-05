@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1369'
+source-wordcount: '1366'
 ht-degree: 0%
 ---
 # [!DNL Salesforce]診斷 {#salesforce-diagnostics}
@@ -65,7 +65,7 @@ ht-degree: 0%
 **類別：**&#x200B;其他
 **訊息：**&#x200B;無法參考轉換的潛在客戶
 **發生狀況：**&#x200B;我們嘗試在連絡人和潛在客戶的最近活動記錄期間記錄到轉換的潛在客戶。 也看過這些推介詞。
-**疑難排解步驟：**&#x200B;請將此專案的任何執行個體回報給我們的[支援團隊](https://nation.marketo.com/t5/Support/ct-p/Support)。
+**疑難排解步驟：**&#x200B;請將此專案的任何執行個體回報給我們的[支援團隊](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 <br> 
 
@@ -169,7 +169,7 @@ ht-degree: 0%
 
 **錯誤：** INVALID_TYPE
 **類別：**&#x200B;存取/驗證
-**訊息：** CreatedDate， （從任務中選取ID） FROM Lead WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject`不支援&#39;Lead&#39;型別。 如果您嘗試使用自訂物件，請務必在實體名稱后附加「__c」。 請參考您的WSDL或描述呼叫以取得適當的名稱
+**訊息：** CreatedDate， （來自任務的SELECT ID） FROM Lead WHERE Email=&#39;emailid&#39;^ERROR at `Row:1:Column:53sObject`不支援&#39;Lead&#39;型別。 如果您嘗試使用自訂物件，請務必在實體名稱后附加「__c」。 請參考您的WSDL或描述呼叫以取得適當的名稱
 **發生狀況：**&#x200B;我們嘗試從Salesforce查詢使用者無權存取的物件型別。 這很可能是因為使用者沒有正確存取該Lead物件的許可權。
 **疑難排解步驟：**&#x200B;授予Salesforce中Lead物件的讀取和更新存取權，或關閉電子郵件記錄和Lead記錄的最近活動記錄。
 

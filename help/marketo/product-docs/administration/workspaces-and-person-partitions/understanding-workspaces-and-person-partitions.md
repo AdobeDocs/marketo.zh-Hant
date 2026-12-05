@@ -33,10 +33,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '546'
-ht-degree: 75%
+source-wordcount: '540'
+ht-degree: 74%
 ---
 # 了解工作區和人員分割 {#understanding-workspaces-and-person-partitions}
 
@@ -44,7 +44,7 @@ ht-degree: 75%
 
 >[!CAUTION]
 >
->工作區的設定方式可能很複雜。 請連絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)，瞭解他們是否適合您。
+>工作區的設定方式可能很複雜。 請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)，瞭解他們是否適合您。
 
 工作區是在 Marketo 中保存行銷資產的獨立區域，例如計畫、登陸頁面、電子郵件等。 其可供多人使用。 每個使用者都可存取一或多個工作區。
 
@@ -136,7 +136,7 @@ ht-degree: 75%
 
 ## 人員分割 {#person-partitions}
 
-人員分割的功用類似於獨立的資料庫。 每個分割都具有自己的人員，不會去除重複或與其他分割混合。 如果您的業務使用案例需要具有相同電子郵件地址的重複記錄，請聯絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support)。
+人員分割的功用類似於獨立的資料庫。 每個分割都具有自己的人員，不會去除重複或與其他分割混合。 如果您的業務使用案例需要具有相同電子郵件地址的重複記錄，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)。
 
 您可以指派人員分割至下列設定中的[工作區](create-a-new-workspace.md)：
 

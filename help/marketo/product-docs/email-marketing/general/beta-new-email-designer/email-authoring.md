@@ -33,9 +33,9 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1531'
+source-wordcount: '1528'
 ht-degree: 5%
 ---
 # 電子郵件製作 {#email-authoring}
@@ -48,7 +48,7 @@ ht-degree: 5%
 
 >[!PREREQUISITES]
 >
->若要存取新的電子郵件設計工具，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 [Marketo 支援](https://nation.marketo.com/t5/support/ct-p/Support)聯絡。
+>若要存取新的電子郵件設計工具，您的Marketo Engage訂閱必須移轉至[Adobe Identity Management系統(IMS)](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview)。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 [Marketo 支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)聯絡。
 
 ## 建立電子郵件 {#create-an-email}
 
@@ -84,7 +84,7 @@ ht-degree: 5%
 
 * [透過HTML或zip檔案匯入您自己的HTML](#import-html)
 
-* [選取現有的範本](#choose-a-template) （我們的其中一個範例或您已儲存的範本）
+* [Select現有的範本](#choose-a-template) （我們的範例或您已儲存的範本）
 
 ### 從頭開始設計 {#design-from-scratch}
 
@@ -140,7 +140,7 @@ ht-degree: 5%
 
 1. 範例範本標籤預設為開啟。
 
-1. 選取您要使用的範本。
+1. Select範本。
 
    ![](assets/authoring-sample-templates-1.png)
 
@@ -170,7 +170,7 @@ ht-degree: 5%
 
    >[!TIP]
    >
-   >選取n:n欄元件以定義您選擇的欄數（介於3到10之間）。 您也可以移動欄下方的箭頭來定義每欄的寬度。
+   >Select n:n欄元件以定義您選擇的欄數（介於3到10之間）。 您也可以移動欄下方的箭頭來定義每欄的寬度。
 
    ![](assets/authoring-add-structure-and-content-1.png)
 
@@ -202,7 +202,7 @@ ht-degree: 5%
 
    >[!NOTE]
    >
-   >若要取代現有的影像，請選取該影像，然後在右側的[設定]索引標籤中按一下&#x200B;**選取資產**。
+   >若要取代現有的影像，請選取該影像，然後按一下右側[設定]索引標籤中的&#x200B;**Select資產**。
 
 ### 圖層、設定和樣式 {#layers-settings-styles}
 
@@ -212,7 +212,7 @@ ht-degree: 5%
 
 下列範例概述在由欄組成的結構元件內調整邊框間距和垂直對齊方式的步驟。
 
-1. 直接在畫布中選取結構元件中的欄，或使用左側顯示的&#x200B;_導覽樹狀結構_。
+1. 直接在畫布中Select結構元件中的欄，或使用左側顯示的&#x200B;_導覽樹狀結構_。
 
 1. 從欄工具列中，按一下&#x200B;_[!UICONTROL Select a column]_&#x200B;工具並選擇您要編輯的工具。
 
@@ -229,7 +229,7 @@ ht-degree: 5%
    * 針對&#x200B;**[!UICONTROL Alignment]**，選取&#x200B;_Top_、_Middle_&#x200B;或&#x200B;_Bottom_&#x200B;圖示。
    * 針對&#x200B;**[!UICONTROL Padding]**，定義所有邊的內距。
 
-     若要調整內距，請選取&#x200B;**[!UICONTROL Different padding for each side]**。 按一下&#x200B;_鎖定_&#x200B;圖示以中斷同步處理。
+     如果您要調整內距，請Select **[!UICONTROL Different padding for each side]**。 按一下&#x200B;_鎖定_&#x200B;圖示以中斷同步處理。
 
    * 展開&#x200B;**[!UICONTROL Advanced]**&#x200B;區段以定義欄的內嵌樣式。
 
@@ -243,7 +243,7 @@ ht-degree: 5%
 
 Token在新編輯器中的運作方式與舊版相同，但圖示看起來不同。 以下範例概述如何使用遞補文字新增名字代號。
 
-1. 選取文字元件。 將游標放在您要顯示權杖的位置，然後按一下&#x200B;**新增個人化**&#x200B;圖示。
+1. Select文字元件。 將游標放在您要顯示權杖的位置，然後按一下&#x200B;**新增個人化**&#x200B;圖示。
 
    ![](assets/authoring-personalize-content-1.png)
 

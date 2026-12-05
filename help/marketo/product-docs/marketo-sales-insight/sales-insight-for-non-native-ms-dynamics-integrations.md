@@ -20,10 +20,10 @@ subfeature_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '1533'
-ht-degree: 2%
+source-wordcount: '1527'
+ht-degree: 1%
 ---
 # 非原生MS [!DNL Dynamics]整合的[!DNL Sales Insight] {#sales-insight-for-non-native-ms-dynamics-integrations}
 
@@ -31,7 +31,7 @@ ht-degree: 2%
 
 >[!PREREQUISITES]
 >
->* 開始設定MSI之前，已為您的Marketo執行個體啟用「MSI非原生」功能。 如果不是，而且您已購買此功能，請連絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。 如果您尚未購買此功能，請聯絡Adobe客戶團隊（您的客戶經理）。
+>* 開始設定MSI之前，已為您的Marketo執行個體啟用「MSI非原生」功能。 如果不是，而且您已購買此功能，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。 如果您尚未購買此功能，請聯絡Adobe客戶團隊（您的客戶經理）。
 >* 下載自訂同步處理[&#128279;](https://mktg-cdn.marketo.com/community/MarketoSalesInsight_NonNative.zip){target="_blank"}的MSI封裝。
 >* 具有MSI安裝程式的MS Dynamics訂閱（目前僅支援[Dynamics Online](/help/marketo/product-docs/marketo-sales-insight/msi-for-microsoft-dynamics/installing/install-and-configure-marketo-sales-insight-in-microsoft-dynamics-online.md){target="_blank"}）。
 >* Marketo REST API [已成功設定](https://experienceleague.adobe.com/zh-hant/docs/marketo-developer/marketo/rest/rest-api){target="_blank"}。 公開的CRUD API將是執行非原生同步的基礎。
@@ -274,6 +274,6 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >針對銷售機會/聯絡人和帳戶物件型別：使用Marketo Sales Insights時，Marketo支援使用您自己的自訂欄位作為外部ID欄位。 如果您需要此自訂的相關協助，請連絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support){target="_blank"}。
+   >針對銷售機會/聯絡人和帳戶物件型別：使用Marketo Sales Insights時，Marketo支援使用您自己的自訂欄位作為外部ID欄位。 如果您需要此自訂的相關協助，請連絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
    正確使用外部欄位是成功非原生同步化的關鍵。 如果您在某些檢視中看不到資料，可能是因為某個欄位未正確同步。 例如，如果在檢視「帳戶」底下的MSI Widget時，沒有顯示潛在客戶的活動和有趣的時刻，則可能是潛在客戶的公司或帳戶未正確同步。 在指定外部欄位時執行此銷售機會的GET要求，可協助您確認該銷售機會是否已正確同步。 此外，Marketo中外部銷售人員的電子郵件必須與MS Dynamics中該使用者的電子郵件相符。 如果電子郵件不符，資料可能不會顯示在MS Dynamics的Marketo索引標籤中。

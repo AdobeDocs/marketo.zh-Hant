@@ -14,10 +14,10 @@ feature_v2:
 subfeature_v2:
   - id: d5c7388a-594e-4d15-9b39-98d6ce479e8b
     internal-label: Microsoft Dynamics
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '447'
-ht-degree: 2%
+source-wordcount: '444'
+ht-degree: 1%
 ---
 # 步驟3之3：使用伺服器對伺服器連線連線Marketo解決方案 {#step-3-of-3-connect-microsoft-dynamics-with-marketo-solution-s2s}
 
@@ -34,7 +34,7 @@ ht-degree: 2%
 
 >[!IMPORTANT]
 >
->如果您要從基本驗證升級為[!DNL OAuth]，您必須聯絡[Marketo支援](https://nation.marketo.com/t5/support/ct-p/Support)以取得更新其他引數的協助。 啟用此功能將暫時停止同步，直到輸入新憑證並重新啟用同步為止。 如果您想要恢復為舊的驗證模式，可以停用該功能（直到2022年4月）。
+>如果您要從基本驗證升級為[!DNL OAuth]，您必須聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant)以取得更新其他引數的協助。 啟用此功能將暫時停止同步，直到輸入新憑證並重新啟用同步為止。 如果您想要恢復為舊的驗證模式，可以停用該功能（直到2022年4月）。
 
 >[!NOTE]
 >
@@ -70,19 +70,19 @@ ht-degree: 2%
    >
    >Marketo中的使用者名稱必須與CRM中的應用程式使用者的[電子郵件地址](https://docs.microsoft.com/en-us/power-platform/admin/manage-application-users#view-or-edit-the-details-of-an-application-user){target="_blank"}相符。 格式可以是`user@domain.com`或DOMAIN\user。
 
-## 選取要同步的欄位 {#select-fields-to-sync}
+## 要同步的Select欄位 {#select-fields-to-sync}
 
 1. 在&#x200B;**[!UICONTROL Step 2: Select Fields to Sync]**&#x200B;中按一下&#x200B;**[!UICONTROL Edit]**。
 
    ![](assets/image2015-3-16-9-3a51-3a28.png)
 
-1. 選取您要同步至Marketo的欄位，以便預先選取它們。 按一下「**[!UICONTROL Save]**」。
+1. Select會提供您要同步至Marketo的欄位，以便預先選取。 按一下「**[!UICONTROL Save]**」。
 
    ![](assets/image2016-8-25-15-3a6-3a11.png)
 
 >[!NOTE]
 >
->Marketo會儲存要同步之欄位的參考。 如果您刪除[!DNL Dynamics]中的欄位，我們建議您在停用[同步處理](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md)的情況下進行刪除。 接著，編輯並儲存[選取要同步處理的欄位](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md)，以重新整理Marketo中的結構描述。
+>Marketo會儲存要同步之欄位的參考。 如果您刪除[!DNL Dynamics]中的欄位，我們建議您在停用[同步處理](/help/marketo/product-docs/crm-sync/salesforce-sync/enable-disable-the-salesforce-sync.md)的情況下進行刪除。 接著，編輯並儲存[Select欄位以同步](/help/marketo/product-docs/crm-sync/microsoft-dynamics-sync/microsoft-dynamics-sync-details/microsoft-dynamics-sync-field-sync/editing-fields-to-sync-before-deleting-them-in-dynamics.md)，以重新整理Marketo中的結構描述。
 
 ## 自訂篩選器的同步欄位 {#sync-fields-for-a-custom-filter}
 

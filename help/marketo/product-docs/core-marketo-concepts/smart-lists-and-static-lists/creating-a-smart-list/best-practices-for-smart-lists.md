@@ -25,10 +25,10 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '592'
-ht-degree: 2%
+source-wordcount: '589'
+ht-degree: 1%
 ---
 # 智慧清單的最佳做法 {#best-practices-for-smart-lists}
 
@@ -40,7 +40,7 @@ ht-degree: 2%
 >
 >**每個Marketo Engage使用者都不一樣。** 資料庫越大，處理作業就越多。 您儲存的活動越多，搜尋所需的時間就越長。
 >
->如果您遇到速度變慢的問題，請嘗試下列提示。 如果問題仍然存在，請聯絡[Marketo支援](https://nation.marketo.com/t5/Support/ct-p/Support){target="_blank"}。
+>如果您遇到速度變慢的問題，請嘗試下列提示。 如果問題仍然存在，請聯絡[Marketo支援](https://experienceleague.adobe.com/support/v2/?lang=zh-Hant){target="_blank"}。
 
 1. **限制歷程記錄 —**&#x200B;歷程記錄篩選器（亦即活動篩選器）是資源密集度最高、最耗時的作業之一。 如果您必須使用它們，請嘗試將日期範圍限制在儘可能短的時間，以減少可搜尋的資料集。 此外，日期範圍不會取代保留期間。 例如：如果您查詢的活動具有90天的保留期間，而您選擇「過去100天」，則只會傳回過去90天的結果。 活動保留期間[可在此找到](https://nation.marketo.com/t5/knowledgebase/marketo-activities-data-retention-policy/ta-p/251480){target="_blank"}。
 1. **限制巢狀智慧列示 —**&#x200B;建立新智慧列示時，請限制使用的「智慧列示成員」篩選器的數量。 這稱為巢狀智慧清單，而參照的每個智慧清單都會增加處理時間。 請改為參考靜態清單或利用[分段](/help/marketo/product-docs/personalization/segmentation-and-snippets/segmentation/create-a-segmentation.md){target="_blank"}。

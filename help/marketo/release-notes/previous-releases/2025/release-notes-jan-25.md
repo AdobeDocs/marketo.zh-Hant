@@ -28,10 +28,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: 8455d9f4c40906c879762c1ba94abe3945b6a8fb
 workflow-type: tm+mt
-source-wordcount: '635'
-ht-degree: 36%
+source-wordcount: '632'
+ht-degree: 35%
 ---
 # 發行說明：2025 年 1 月 {#release-notes-jan-25}
 
@@ -56,7 +56,7 @@ ht-degree: 36%
   </tr>
     <tr>
    <td><strong>新電子郵件Designer</strong>：使用Marketo Engage中的新原生電子郵件Designer，建立現代且有效的電子郵件。 存取其中一個預先設計的現成電子郵件範本，或輕鬆建立您自己的範本。 使用動態內容並從Adobe Experience Manager雲端服務存取影像。 使用Content Accelerator Gen-AI功能，大規模建立創新且高效能的電子郵件。
-   <p><img src="assets/note-icon.png" alt="附註圖示"> 注意：若要存取新的電子郵件設計工具，您的Marketo Engage訂閱必須移轉至<a href="https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management系統(IMS)</a>。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 <a href="https://nation.marketo.com/t5/support/ct-p/Support">Marketo 支援</a>聯絡。 若要存取Content Accelerator Gen-AI功能，請聯絡Adobe客戶團隊。</td>
+   <p><img src="assets/note-icon.png" alt="附註圖示"> 注意：若要存取新的電子郵件設計工具，您的Marketo Engage訂閱必須移轉至<a href="https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/administration/marketo-with-adobe-identity/adobe-identity-management-overview">Adobe Identity Management系統(IMS)</a>。 如果您尚未收到邀請，而您想要請求加速處理，請和 Adobe 客戶團隊 (您的客戶經理) 或 <a href="https://experienceleague.adobe.com/support/v2/?lang=zh-Hant">Marketo 支援</a>聯絡。 若要存取Content Accelerator Gen-AI功能，請聯絡Adobe客戶團隊。</td>
    <td>已發行</td>
    <td><a href="/help/marketo/product-docs/email-marketing/email-designer/overview.md">電子郵件設計工具概觀</a></td>
   </tr>
