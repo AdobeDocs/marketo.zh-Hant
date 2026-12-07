@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f9fe6ecbdea51b51d14bd3faeef52ca9c02c831b
+source-git-commit: ad29d8756575ff30997e6bfcf65409e60058e8a6
 workflow-type: tm+mt
-source-wordcount: '203'
-ht-degree: 1%
+source-wordcount: '208'
+ht-degree: 0%
 ---
 # 建立[!DNL Webhook] {#create-a-webhook}
 
@@ -32,19 +32,15 @@ ht-degree: 1%
 
 1. 在「我的Marketo」中，按一下「**[!UICONTROL Admin]**」。
 
-   ![](assets/create-a-webhook-1.png)
-
 1. 按一下「**[!UICONTROL Webhooks]**」。
 
-   ![](assets/create-a-webhook-2.png)
+   ![](assets/create-a-webhook-1.png)
 
 1. 按一下「**[!UICONTROL New Webhook]**」。
 
-   ![](assets/create-a-webhook-3.png)
+   ![](assets/create-a-webhook-2.png)
 
 1. 命名並設定您的[!DNL Webhook]。
-
-   ![](assets/create-a-webhook-4.png)
 
    >[!NOTE]
    >
@@ -56,14 +52,14 @@ ht-degree: 1%
 
    * **[!UICONTROL Request Token Encoding]**：如果權杖值包含特殊字元（例如&amp;符號），請指出您要求的格式（**JSON**&#x200B;或&#x200B;**表單/URL**）。
 
-   * **[!UICONTROL Response type]**：選取您從服務收到的回應格式（**JSON**&#x200B;或&#x200B;**XML**）。
+   * **[!UICONTROL Response type]**：Select您從服務收到的回應格式（**JSON**&#x200B;或&#x200B;**XML**）。
 
-   * **[!UICONTROL Request Type]**：選取要使用的HTTP方法(DELETE、GET、PATCH、POST、PUT)。
+   * **[!UICONTROL Request Type]**：Select要使用的HTTP方法(DELETE、GET、PATCH、POST、PUT)。
 
-1. 按一下「**[!UICONTROL Create]**」。
+1. 設定Webhook時，按一下&#x200B;**[!UICONTROL Create]**。
 
-   ![](assets/create-a-webhook-5.png)
+   ![](assets/create-a-webhook-3.png)
 
 >[!NOTE]
 >
->深入瞭解[[!DNL Webhooks]](https://experienceleague.adobe.com/zh-hant/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}。
+>深入瞭解[[!DNL Webhooks]](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/webhooks/webhooks){target="_blank"}。
