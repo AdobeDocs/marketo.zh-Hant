@@ -50,7 +50,7 @@ ht-degree: 18%
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-2.png)
 
-1. 輸入&#x200B;**[!UICONTROL Display Name]**，為服務選取&#x200B;**[!UICONTROL Custom]**，輸入&#x200B;**[!UICONTROL Description]**，然後選取先前建立的&#x200B;**[!UICONTROL API Only User]** [](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md)。 完成後請按一下 **[!UICONTROL Create]**。
+1. 輸入&#x200B;**[!UICONTROL Display Name]**，為服務選取&#x200B;**[!UICONTROL Custom]**，輸入&#x200B;**[!UICONTROL Description]**，然後選取先前建立的&#x200B;**[!UICONTROL API Only User]** [&#128279;](/help/marketo/product-docs/administration/users-and-roles/create-api-only-user.md)。 完成後請按一下 **[!UICONTROL Create]**。
 
    ![](assets/create-a-custom-service-for-use-with-rest-api-3.png)
 
