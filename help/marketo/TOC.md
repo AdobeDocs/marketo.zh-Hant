@@ -3,8 +3,8 @@ audience: end-user
 user-guide-title: Marketo 指南
 user-guide-description: Marketo 產品文件
 feature-set: Marketo Engage
-nudge: toc-retry
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+nudge: redo
+source-git-commit: 7795461a75f25d1db2927e2bd7e9498dcdef791a
 workflow-type: tm+mt
 source-wordcount: '8954'
 ht-degree: 96%
