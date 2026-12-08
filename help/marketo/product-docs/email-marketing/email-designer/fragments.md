@@ -74,7 +74,7 @@ ht-degree: 1%
 
 按一下右上角的&#x200B;_自訂表格_&#x200B;圖示（![自訂表格圖示](assets/icon-column-settings.svg)），自訂您要顯示在表格中的欄。
 
-選取您想要的資料行，然後按一下&#x200B;**[!UICONTROL Apply]**。
+Select您要的資料行，然後按一下&#x200B;**[!UICONTROL Apply]**。
 
 ![自訂資料表模型](assets/access-and-manage-fragments-3.png){width="400" zoomable="yes"}
 
@@ -301,9 +301,9 @@ ht-degree: 1%
 
 1. 若要將內容儲存為片段，請按一下&#x200B;**[!UICONTROL More]**&#x200B;並選擇&#x200B;**[!UICONTROL Save as Fragment]**。
 
-1. 選取要包含在片段中的不同元素。
+1. Select要包含在片段中的不同元素。
 
-   按住Shift或Control按鈕，選取多個結構。
+   按住Shift或Control按鈕，Select多個結構。
 
    您只能選取彼此相鄰的結構。
 
