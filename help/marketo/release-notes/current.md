@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ ht-degree: 9%
    <th style="width:25%">文件</th>
   </tr>
   <tr>
-   <td><strong>個人層級的電子郵件追蹤</strong>：個人層級的電子郵件追蹤覆寫可讓您控制個人電子郵件的開啟和點選追蹤；支援同意和隱私權要求。</td>
+   <td><strong>個人層級的電子郵件追蹤</strong>：個人層級的電子郵件追蹤覆寫可讓您控制個別人員的電子郵件開啟和點選追蹤，以支援同意和隱私權要求。</td>
    <td>已發行</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">個人層級的電子郵件追蹤</a></td>
   </tr>

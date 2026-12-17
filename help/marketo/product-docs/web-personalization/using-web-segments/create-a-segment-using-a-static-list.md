@@ -16,14 +16,18 @@ feature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: f3418961b6e4611317b38dcd54a76871e9f2560d
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
-source-wordcount: '174'
-ht-degree: 9%
+source-wordcount: '225'
+ht-degree: 7%
 ---
 # 使用靜態清單建立區段 {#create-a-segment-using-a-static-list}
 
 根據已知的Web訪客是否在Marketo [靜態清單](/help/marketo/product-docs/core-marketo-concepts/smart-lists-and-static-lists/static-lists/understanding-static-lists.md)中，在訪客造訪您的網站時劃分已知的Web訪客。
+
+>[!IMPORTANT]
+>
+>靜態清單成員資格同步是共用資源。 雖然同步已排定每10分鐘執行一次，但成員資格變更最多可能需要12小時才會顯示在RTP中。 因此，在Marketo中新增人員或將其從靜態清單中移除時，可能不會立即在RTP中顯示。
 
 1. 前往 **[!UICONTROL Segments]**。
 
