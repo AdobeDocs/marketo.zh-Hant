@@ -26,7 +26,7 @@ subfeature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6f823ac98e7a64b7fcdd718184b98c2399353037
+source-git-commit: fc991156654611de1bb40218eed4576fe29edd85
 workflow-type: tm+mt
 source-wordcount: '604'
 ht-degree: 9%
@@ -49,7 +49,7 @@ ht-degree: 9%
    <th style="width:25%">文件</th>
   </tr>
   <tr>
-   <td><strong>個人層級的電子郵件追蹤</strong>：個人層級的電子郵件追蹤覆寫可讓您控制個人電子郵件的開啟和點選追蹤；支援同意和隱私權要求。</td>
+   <td><strong>個人層級的電子郵件追蹤</strong>：個人層級的電子郵件追蹤覆寫可讓您控制個別人員的電子郵件開啟和點選追蹤，以支援同意和隱私權要求。</td>
    <td>已發行</td>
    <td><a href="/help/marketo/product-docs/administration/email-setup/email-tracking-at-person-level.md" target="_blank">個人層級的電子郵件追蹤</a></td>
   </tr>
@@ -113,8 +113,8 @@ ht-degree: 9%
 
 * **淘汰傳統UI**： Marketo Engage介面現在具有重新整理的外觀，包括更新的功能表、圖示和配置，以提供更乾淨、更現代的體驗。 這僅是視覺化更新；不會變更現有功能或工作流程。 您目前可以使用下拉式功能表，在Classic介面和重新整理介面之間切換，但Classic介面將於2027年1月底前淘汰（確切日期待定）。
 
-* **棄用從網頁抓取影像**：為了符合現代安全性和隱私權的最佳實務，從11月發行版本起，[從網頁抓取影像](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"}功能將被棄用。
+* **棄用從網頁抓取影像**：為了符合現代安全性和隱私權的最佳實務，從11月發行版本起，[從網頁抓取影像](https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/demand-generation/images-and-files/grab-the-images-from-a-web-page){target="_blank"}功能將被棄用。
 
 * **自訂活動屬性的API名稱限制**：透過API或UI建立的自訂活動屬性的API名稱現在只能包含英數字元和底線，而且必須以英數字元開頭。
 
-* **取得潛在客戶活動與取得潛在客戶變更的靜態清單大小限制**：自2026年9月30日起，如果目標清單包含10,000個或更多潛在客戶，對含有`listId`引數的Get Lead Activities或Get Lead Changes端點的呼叫會以1003錯誤碼（表示目標靜態清單具有太多記錄）開始失敗。 如需詳細資訊，請參閱[移轉指南](https://experienceleague.adobe.com/zh-hant/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}。
+* **取得潛在客戶活動與取得潛在客戶變更的靜態清單大小限制**：自2026年9月30日起，如果目標清單包含10,000個或更多潛在客戶，對含有`listId`引數的Get Lead Activities或Get Lead Changes端點的呼叫會以1003錯誤碼（表示目標靜態清單具有太多記錄）開始失敗。 如需詳細資訊，請參閱[移轉指南](https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/rest/lead-database/migration){target="_blank"}。
